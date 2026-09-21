@@ -1,0 +1,29 @@
+# User unit: install as ~/.config/systemd/user/reachy-mini-daemon.service for
+# the selected deployment account (a lingering user session), then
+# `systemctl --user enable --now`.
+#
+# The official daemon owns the motor serial link only. Media is disabled so the
+# learning-buddy service is the single owner of Reachy's speaker/microphone
+# through PipeWire, and no dataset/model network checks run in the background.
+# The approved policy is the official wake-up on start (head to neutral, brief
+# nod, antennas to neutral) and the official sleep pose on stop.
+[Unit]
+Description=Reachy Mini daemon (loopback-only, motors only)
+After=default.target
+StartLimitIntervalSec=120
+StartLimitBurst=4
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/reachy-learning-buddy
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/reachy-learning-buddy/.venv/bin/reachy-mini-daemon --no-media --no-preload-datasets --dataset-update-interval 0 --fastapi-host 127.0.0.1 --fastapi-port 8000 --wake-up-on-start --goto-sleep-on-stop --log-level INFO
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=25
+KillSignal=SIGINT
+UMask=0077
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

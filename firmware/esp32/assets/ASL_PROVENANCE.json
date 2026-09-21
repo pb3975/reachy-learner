@@ -1,0 +1,195 @@
+{
+  "source_provenance": "src/reachy_learning/web/static/asl/provenance.json",
+  "source_license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/Category:ASL_letters",
+  "conversion": "ImageMagick 7: fit within 125x150, center on 135x160, extract 8-bit alpha for LVGL LV_IMG_CF_ALPHA_8BIT",
+  "dimensions": {
+    "width": 135,
+    "height": 160,
+    "bytes_per_asset": 21600
+  },
+  "assets": [
+    {
+      "letter": "A",
+      "source": "src/reachy_learning/web/static/asl/letter-a.png",
+      "source_sha256": "ba1a57e71ffa6862dc8879b5068059a2ddb02acfc07cff1cfadb3354eb3f460d",
+      "output": "firmware/esp32/main/assets/asl/a.a8",
+      "output_sha256": "c4d51e53013fbec6dddafecae2e2f0ac1165a825b19aa8748cab830ce251284b"
+    },
+    {
+      "letter": "B",
+      "source": "src/reachy_learning/web/static/asl/letter-b.png",
+      "source_sha256": "789fdd0d0bed382c265ef883b80be5faa84480c3459c9d1dfd3bbc9781e36906",
+      "output": "firmware/esp32/main/assets/asl/b.a8",
+      "output_sha256": "87d255c335f467805dfdcd90ee080495f6c6e6c7d7e3d9ad6af447bfe5354bbb"
+    },
+    {
+      "letter": "C",
+      "source": "src/reachy_learning/web/static/asl/letter-c.png",
+      "source_sha256": "1376d112f6287591897cc5bbfde970319316090530349b4d869f4184433622ac",
+      "output": "firmware/esp32/main/assets/asl/c.a8",
+      "output_sha256": "03db41bde5c8b3c6227e528f7a9c00156ab9058d3c48bfe0307fd92051497935"
+    },
+    {
+      "letter": "D",
+      "source": "src/reachy_learning/web/static/asl/letter-d.png",
+      "source_sha256": "051bb1c7d55e1783d41957f52e97d221c540467b630ae0c8d306925b0a850df4",
+      "output": "firmware/esp32/main/assets/asl/d.a8",
+      "output_sha256": "4296da69486556daf51b26b668c1fa40e4c702153b1a377fc0b6a1ac358f14df"
+    },
+    {
+      "letter": "E",
+      "source": "src/reachy_learning/web/static/asl/letter-e.png",
+      "source_sha256": "c9bf0c02607e9263adbb5902b0894a6e25b32ae342ce47bfa08f989969cbfde4",
+      "output": "firmware/esp32/main/assets/asl/e.a8",
+      "output_sha256": "013970671d523cf28a14e9feaedb7c234e79a25035a1f0a69d34ba65328029ff"
+    },
+    {
+      "letter": "F",
+      "source": "src/reachy_learning/web/static/asl/letter-f.png",
+      "source_sha256": "adf6d2ae6777b41a1b95e93609b21aea83dccbcae0b0048323ab4a09317b825e",
+      "output": "firmware/esp32/main/assets/asl/f.a8",
+      "output_sha256": "56276bd34eda306accb7bd2343418bc1b4c9618309b74f1a625ba7df40e1874c"
+    },
+    {
+      "letter": "G",
+      "source": "src/reachy_learning/web/static/asl/letter-g.png",
+      "source_sha256": "fe36aeae214a5f35d09ee084eab4fc9a84065e11bec25b2d27e260cf0d7cd9fa",
+      "output": "firmware/esp32/main/assets/asl/g.a8",
+      "output_sha256": "17411ca452870cf4dd90ee276d10c4df56688696ef70722ad8d8e2196658ca3f"
+    },
+    {
+      "letter": "H",
+      "source": "src/reachy_learning/web/static/asl/letter-h.png",
+      "source_sha256": "ebe6f21129aff7bbaaff539d4be67c3d8f94493e448aa0a8877c9b2e8a167326",
+      "output": "firmware/esp32/main/assets/asl/h.a8",
+      "output_sha256": "899962138802a76c11d7b8cedd3c27d63aaed076f96f4b356db5194f33abafea"
+    },
+    {
+      "letter": "I",
+      "source": "src/reachy_learning/web/static/asl/letter-i.png",
+      "source_sha256": "6cfe58be06d55ad25d10c1ecacee1b71183d1708ce7bd476301fedbe71b398bb",
+      "output": "firmware/esp32/main/assets/asl/i.a8",
+      "output_sha256": "b230a22468ab2b02458ffc66c0e828e920d598841168de88591cbe14daa17ecb"
+    },
+    {
+      "letter": "J",
+      "source": "src/reachy_learning/web/static/asl/letter-j.png",
+      "source_sha256": "b36b59bc29c48d6bb4381c2cf3eb817455f4e1f941093b4d53f2696a5e67e6d7",
+      "output": "firmware/esp32/main/assets/asl/j.a8",
+      "output_sha256": "7d7bc2df6c7ee1a4cea6fc63f50ff675de09d97d5c2d7ab6ab358959fade565b"
+    },
+    {
+      "letter": "K",
+      "source": "src/reachy_learning/web/static/asl/letter-k.png",
+      "source_sha256": "73aae3c4af32f72eccbbcb00b46dd05c055d3da10ff3d9bfc5f418456b411153",
+      "output": "firmware/esp32/main/assets/asl/k.a8",
+      "output_sha256": "a70c4f6dee143ac4a9d0a38f2ab9a423629b95a7e82d0f84a1aa44ade8764ffc"
+    },
+    {
+      "letter": "L",
+      "source": "src/reachy_learning/web/static/asl/letter-l.png",
+      "source_sha256": "78f7be96bcd9dfd008b3b1e77d64db6d817ab218c924de8b460440fec37561a4",
+      "output": "firmware/esp32/main/assets/asl/l.a8",
+      "output_sha256": "69cf05bd5469a0a6be856f83a4e010f348e5f524e66bb2a64404977d4902ab46"
+    },
+    {
+      "letter": "M",
+      "source": "src/reachy_learning/web/static/asl/letter-m.png",
+      "source_sha256": "9838bff5fb2515f3d247e9dda87a9d2851638949e58b660bbee70aa527ca8398",
+      "output": "firmware/esp32/main/assets/asl/m.a8",
+      "output_sha256": "cc40c5a9d3ea4418488934cfdd175d001c0456d76bd5f912cd97bfcdc4703651"
+    },
+    {
+      "letter": "N",
+      "source": "src/reachy_learning/web/static/asl/letter-n.png",
+      "source_sha256": "49ea24f8e595d3d8b1673d7e98401183205d9cab73b21feda798cbc0494c76ed",
+      "output": "firmware/esp32/main/assets/asl/n.a8",
+      "output_sha256": "3d1d776a6fe7dc8c94e926e194facfd6a82b3a1bb446b67895b8a1e55fec09ed"
+    },
+    {
+      "letter": "O",
+      "source": "src/reachy_learning/web/static/asl/letter-o.png",
+      "source_sha256": "7c0950b3a3f979d606b103bc59835405e72d0aa05bc4b1cb14711d82ed0eaba1",
+      "output": "firmware/esp32/main/assets/asl/o.a8",
+      "output_sha256": "aea275ca5a0631af72bb8b91415ac4e8d0157e19a33e2974909e10fb5d89c76f"
+    },
+    {
+      "letter": "P",
+      "source": "src/reachy_learning/web/static/asl/letter-p.png",
+      "source_sha256": "0bee5295cd4212cd34441c19920bc8bf13edac243c94e01d0b362c27c070192e",
+      "output": "firmware/esp32/main/assets/asl/p.a8",
+      "output_sha256": "3557bbb5a79e32ec92b2f2e14444d514c249913b28d26c2be874adb163766367"
+    },
+    {
+      "letter": "Q",
+      "source": "src/reachy_learning/web/static/asl/letter-q.png",
+      "source_sha256": "a9f9e6e769073ecf14403f770eacdffc41e55504eeb32aa77704e31c550d2017",
+      "output": "firmware/esp32/main/assets/asl/q.a8",
+      "output_sha256": "02773a8269c9e8e1c730d46e2efee3407c09672c7e98e5b3736f859e08d3a74c"
+    },
+    {
+      "letter": "R",
+      "source": "src/reachy_learning/web/static/asl/letter-r.png",
+      "source_sha256": "8f19b08be652af7d18adda4de22152254a394dd2768d28310beaed0562c35dd2",
+      "output": "firmware/esp32/main/assets/asl/r.a8",
+      "output_sha256": "e34241df3ffc734a2f5e96273f5c50241448625cc3a30dadb64d27ec3a4fec93"
+    },
+    {
+      "letter": "S",
+      "source": "src/reachy_learning/web/static/asl/letter-s.png",
+      "source_sha256": "6abe3ee9e9185ab6833290aea5aed929db6d4b4fd050058e4c3ee303eaebbab8",
+      "output": "firmware/esp32/main/assets/asl/s.a8",
+      "output_sha256": "831d9564eb82a33995564162a754c1eff14c2b1fb2b3cc05f6188e16713b509f"
+    },
+    {
+      "letter": "T",
+      "source": "src/reachy_learning/web/static/asl/letter-t.png",
+      "source_sha256": "62c8de9d30a726ce823b08cb9c88fc57751938639ddac8a6e4eca59c23961a8d",
+      "output": "firmware/esp32/main/assets/asl/t.a8",
+      "output_sha256": "6b3ddf696838f982fb7b67ef9d564fad025627bb978155360c79be7f020948be"
+    },
+    {
+      "letter": "U",
+      "source": "src/reachy_learning/web/static/asl/letter-u.png",
+      "source_sha256": "f460be65c8c9256553fbd2c4b5797fd697c1a8b8bf3f4d060894e8b8eacf0fda",
+      "output": "firmware/esp32/main/assets/asl/u.a8",
+      "output_sha256": "85cc93967edd7bb6f102a7c4d90f14520fc6abbbcbe8f3f641a8c9c77473d29f"
+    },
+    {
+      "letter": "V",
+      "source": "src/reachy_learning/web/static/asl/letter-v.png",
+      "source_sha256": "c82d463541f4e61dd66ebf56e15aa87f891f63948ba0f5b82248a53f48bdba44",
+      "output": "firmware/esp32/main/assets/asl/v.a8",
+      "output_sha256": "633df5b07edf736ba1d87a0b9990119d90585585eac50dec3628cf03b9036dd2"
+    },
+    {
+      "letter": "W",
+      "source": "src/reachy_learning/web/static/asl/letter-w.png",
+      "source_sha256": "4afbb51c0b8de6d3ee2e9ccd92bdf336c7366e4804953e70760d99edab5abda6",
+      "output": "firmware/esp32/main/assets/asl/w.a8",
+      "output_sha256": "c345c918b01b64318d8d98bd30efb090bfa59b0a7e88f26b4d060ac5e333bfa5"
+    },
+    {
+      "letter": "X",
+      "source": "src/reachy_learning/web/static/asl/letter-x.png",
+      "source_sha256": "3e60c3820386cf8c45c4fa0c0d85a755b1e68db1bbedf2fa9b5015b71c0a4370",
+      "output": "firmware/esp32/main/assets/asl/x.a8",
+      "output_sha256": "2ab83dd4597df14cabcb8bebaba406ea7f405e3288c4aee1bab6d96cdf94c0c7"
+    },
+    {
+      "letter": "Y",
+      "source": "src/reachy_learning/web/static/asl/letter-y.png",
+      "source_sha256": "67678064c66b75e665151327fcf0179ec75f100feea38ed97da107b6a5779bcf",
+      "output": "firmware/esp32/main/assets/asl/y.a8",
+      "output_sha256": "8e4cbc67acfcb5ff07e5939135a7a3682c18bb7aeb6dd7d1fea1d01f90e12761"
+    },
+    {
+      "letter": "Z",
+      "source": "src/reachy_learning/web/static/asl/letter-z.png",
+      "source_sha256": "66a57b986ebb3cd4520876dbf18686c31328c5fe430544a8e69a056e41564a5f",
+      "output": "firmware/esp32/main/assets/asl/z.a8",
+      "output_sha256": "7ee12082e46951d87a78a4de30bae08f0f42cde7fe7398c46d70daafb6c0182e"
+    }
+  ]
+}

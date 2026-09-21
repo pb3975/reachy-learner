@@ -1,0 +1,38 @@
+:root { color-scheme: dark; font-family: Inter, ui-rounded, system-ui, sans-serif; background: #101722; color: #eef7ff; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; }
+.emulator-header { min-height: 64px; padding: 10px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; background: #182536; border-bottom: 1px solid #31475f; }
+.emulator-header div { display: grid; gap: 2px; }.emulator-header span { color: #9db1c7; font-size: .82rem; }.emulator-header nav { display: flex; gap: 14px; }.emulator-header a { color: #8edcff; }
+main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 380px); gap: 24px; padding: 24px; align-items: start; }
+#device-stage { position: relative; margin: 0 auto; }
+#device-screen { position: absolute; inset: 0 auto auto 0; width: 480px; height: 480px; overflow: hidden; transform-origin: top left; background: linear-gradient(155deg, #07304a, #09243a 52%, #182440); border: 10px solid #20242a; border-radius: 22px; box-shadow: 0 18px 60px #0009; display: grid; grid-template-rows: 34px 28px minmax(0, 1fr) auto; }
+.device-status { padding: 6px 12px; display: flex; justify-content: space-between; text-transform: uppercase; letter-spacing: .08em; font-size: 13px; background: #041725aa; }
+#progress { padding: 4px 14px; display: flex; justify-content: space-between; color: #aee9ff; font-size: 14px; }
+#progress[hidden] { display: block; visibility: hidden; }
+#device-content { min-height: 0; padding: 4px 24px 8px; display: grid; align-content: center; justify-items: center; text-align: center; gap: 8px; overflow: hidden; }
+.device-kind { margin: 0; color: #aee9ff; font-size: 17px; font-weight: 700; letter-spacing: .02em; }
+/* 448x168 on the board: the panel wraps rather than overflowing, and counts
+   above ten (three rows of five) drop to the smaller size the firmware uses. */
+#device-visual { min-height: 104px; max-height: 154px; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; text-align: center; overflow-wrap: anywhere; font-size: 76px; line-height: 1; overflow: hidden; }
+#device-visual.dense { font-size: 40px; line-height: 1.15; }
+#device-visual img { display: block; max-height: 150px; max-width: 210px; object-fit: contain; filter: invert(1); }
+#device-text { margin: 0; max-width: 420px; font-size: clamp(23px, 5.5vw, 31px); line-height: 1.12; overflow-wrap: anywhere; }
+#device-error { margin: 0; color: #ffd0c8; font-size: 16px; }
+#device-actions { padding: 10px 14px 14px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; max-height: 142px; overflow: hidden; }
+#device-actions button { min-height: 54px; padding: 8px 10px; border: 2px solid #73d5ff; border-radius: 14px; background: #0c5374; color: white; font: inherit; font-size: 18px; font-weight: 750; touch-action: manipulation; }
+#device-actions button.danger { border-color: #ff9587; background: #7b2d34; }
+#connection-overlay { position: absolute; inset: 34px 0 0; display: grid; place-content: center; gap: 8px; padding: 30px; text-align: center; background: #07111ee8; z-index: 5; font-size: 18px; }
+#connection-overlay strong { font-size: 32px; }#connection-overlay[hidden] { display: none; }
+.lifecycle-card { position: absolute; top: 118px; left: 25px; right: 25px; display: grid; gap: 8px; padding: 26px 22px; text-align: center; background: #fffdf7; color: #29324f; border: 4px solid #7357d8; border-radius: 24px; z-index: 4; font-size: 18px; }
+.lifecycle-card strong { font-size: 28px; }.lifecycle-card[hidden] { display: none; }
+.fault-panel { background: #182536; border: 1px solid #31475f; border-radius: 18px; padding: 18px; }.panel-heading { display: flex; align-items: start; justify-content: space-between; gap: 12px; }.panel-heading p { margin: 0; color: #73d5ff; text-transform: uppercase; font-size: 12px; letter-spacing: .1em; }.panel-heading h2 { margin: 3px 0 14px; font-size: 20px; }.panel-heading label { display: grid; gap: 4px; font-size: 13px; }
+select, button { font: inherit; }.fault-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }.fault-grid > * { min-height: 42px; }.fault-grid label { display: flex; align-items: center; gap: 8px; font-size: 14px; }.diagnostics { display: grid; gap: 8px; margin: 18px 0; }.diagnostics div { display: grid; grid-template-columns: 145px 1fr; gap: 8px; }.diagnostics dt { color: #9db1c7; }.diagnostics dd { margin: 0; overflow-wrap: anywhere; }.privacy { color: #9db1c7; font-size: 13px; }
+@media (max-width: 880px) { .emulator-header { align-items: flex-start; }.emulator-header nav { display: grid; text-align: right; } main { grid-template-columns: 1fr; padding: 14px; }.fault-panel { width: min(100%, 480px); margin: auto; } }
+
+/* Geography picture + choice cards, laid out as the firmware does. */
+.geo-row { display: flex; align-items: center; justify-content: center; gap: 18px; width: 100%; }
+.geo-row .geo-picture { max-width: 150px; max-height: 120px; width: auto; height: auto; }
+.geo-cards { display: flex; flex-direction: column; gap: 6px; }
+.geo-cards span { display: block; width: 220px; padding: 8px 10px; background: #fff; border-radius: 12px; font-size: 20px; font-weight: 700; color: #403078; text-align: center; }
+.geo-row .geo-name { font-size: 28px; font-weight: 700; color: #403078; }
+#device-visual img.geo-picture { filter: none; }

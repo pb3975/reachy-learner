@@ -1,0 +1,708 @@
+{
+ "bounds": {
+  "antenna_rad": 3.2,
+  "body_yaw_degrees": 30.0,
+  "head_z_mm": 25.0,
+  "pitch_degrees": 30.0,
+  "roll_degrees": 30.0,
+  "seconds": 8.0,
+  "sound_peak": 30000,
+  "sound_seconds": 4.0,
+  "yaw_degrees": 45.0
+ },
+ "datasets": {
+  "pollen-robotics/reachy-mini-dances-library": {
+   "license": "apache-2.0",
+   "revision": "3564295e72d41c1271f46bf5540a3fcad9d5f669",
+   "url": "https://huggingface.co/datasets/pollen-robotics/reachy-mini-dances-library"
+  },
+  "pollen-robotics/reachy-mini-emotions-library": {
+   "license": "apache-2.0",
+   "revision": "873ae49f0b89114b7e535eff0c1f7560d21d9357",
+   "url": "https://huggingface.co/datasets/pollen-robotics/reachy-mini-emotions-library"
+  }
+ },
+ "face_model": {
+  "bytes": 229738,
+  "file": "face_detection_yunet_2026may.onnx",
+  "license": "mit",
+  "repo": "pollen-robotics/face_detection_yunet_2026may",
+  "revision": "2b8e922362946a0db67e861bae0f77826980effd",
+  "sha256": "ebafce4e3c118d6554634be5c27ab333b4c047a9a8c3faf1d7cf93101c22f0f0",
+  "url": "https://huggingface.co/pollen-robotics/face_detection_yunet_2026may"
+ },
+ "generated_by": "scripts/build_move_catalog.py",
+ "moments": {
+  "break": [
+   "dance1",
+   "side_to_side_sway",
+   "groovy_sway_and_roll",
+   "head_tilt_roll",
+   "serenity1"
+  ],
+  "celebrate": [
+   "cheerful1",
+   "enthusiastic1",
+   "proud2",
+   "dance1",
+   "dizzy_spin",
+   "interwoven_spirals",
+   "surprised1"
+  ],
+  "correct": [
+   "cheerful1",
+   "enthusiastic1",
+   "success1",
+   "success2",
+   "dance1",
+   "laughing1",
+   "amazed1",
+   "yes1",
+   "proud2"
+  ],
+  "hint": [
+   "thoughtful2",
+   "understanding1",
+   "inquiring2"
+  ],
+  "idle": [],
+  "incorrect": [
+   "downcast1",
+   "no_sad1",
+   "oops1",
+   "resigned1",
+   "yes_sad1",
+   "oops2",
+   "displeased2"
+  ],
+  "prompt": [
+   "attentive1",
+   "inquiring2",
+   "yeah_nod",
+   "simple_nod",
+   "uh_huh_tilt",
+   "chicken_peck"
+  ],
+  "question": [
+   "inquiring1",
+   "attentive1",
+   "inquiring2"
+  ],
+  "summary": [
+   "welcoming1",
+   "grateful1",
+   "proud1",
+   "yeah_nod"
+  ]
+ },
+ "moves": {
+  "amazed1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 3.42,
+   "measurement": {
+    "antenna_rad": 1.59,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 7.6,
+    "pitch_degrees": 7.1,
+    "roll_degrees": 26.8,
+    "yaw_degrees": 8.2
+   },
+   "sound_pcm_sha256": "564ea7e704b8c160f68a47296c6291a8ed3a6c73ee80c2d6d1b54fee6021a725",
+   "sound_seconds": 3.478,
+   "sound_source_sha256": "828b09223f4dc16e6c06e19760a258aad199dc27fb086a2e0fe511327bb92a5f",
+   "trajectory_sha256": "3a80694a7de568c53e72eecb2fed8901d533f9beb0699e336dfa0636944a30e4"
+  },
+  "attentive1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 4.28,
+   "measurement": {
+    "antenna_rad": 0.97,
+    "body_yaw_degrees": 1.1,
+    "head_z_mm": 8.6,
+    "pitch_degrees": 21.4,
+    "roll_degrees": 3.4,
+    "yaw_degrees": 3.5
+   },
+   "sound_pcm_sha256": "8775c4930808a9ccb20a33a73c5436a5142af0173231629693ba770354012cf5",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "1c81ec72095c1e61dab0a5bc763f8af3418c496f98db23babcfd8147b81ec98f",
+   "trajectory_sha256": "eac086094c388fbe9d6d704ba3705578526de3c0b6343b4774fca965d91a58e4"
+  },
+  "calming1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 6.06,
+   "measurement": {
+    "antenna_rad": 2.72,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 11.6,
+    "pitch_degrees": 13.7,
+    "roll_degrees": 2.6,
+    "yaw_degrees": 4.2
+   },
+   "sound_pcm_sha256": "13596f5d309bea24b01ac390cb85b5d0204b0dcb2a3612e699c910d9cffee1c2",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "033b1c0bed8af08d394edccd70aabe3402864a36168d470ae0c7c1c4a18cd3bd",
+   "trajectory_sha256": "4d6b4449bdee31507e7657b5daa19e7bdfb2d7625baba3e6267add43a19b3fe2"
+  },
+  "cheerful1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.8,
+   "measurement": {
+    "antenna_rad": 0.53,
+    "body_yaw_degrees": 26.3,
+    "head_z_mm": 20.0,
+    "pitch_degrees": 7.2,
+    "roll_degrees": 26.8,
+    "yaw_degrees": 19.3
+   },
+   "sound_pcm_sha256": "13a5666e2ecc0dce11167a8c6c676e76ababbdd777756596c071bf48587cb048",
+   "sound_seconds": 3.788,
+   "sound_source_sha256": "d8279d09ae95c70f94a5ed76b1659fe226663a4c91c5cd7d67981729ca7a1b76",
+   "trajectory_sha256": "158a235b49aceaefa4fc245ee34478d6321fcefe16a90846b5a09472ed535186"
+  },
+  "chicken_peck": {
+   "dataset": "pollen-robotics/reachy-mini-dances-library",
+   "duration_seconds": 1.84,
+   "measurement": {
+    "antenna_rad": 0.52,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 0.0,
+    "pitch_degrees": 5.7,
+    "roll_degrees": 0.0,
+    "yaw_degrees": 0.0
+   },
+   "sound_pcm_sha256": null,
+   "sound_seconds": 0.0,
+   "sound_source_sha256": null,
+   "trajectory_sha256": "6c9b2edb5de4194bd5d21cb3a41463d62211ed18b141a1ea93c6192a066b127e"
+  },
+  "dance1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 3.24,
+   "measurement": {
+    "antenna_rad": 0.83,
+    "body_yaw_degrees": 0.8,
+    "head_z_mm": 16.3,
+    "pitch_degrees": 5.5,
+    "roll_degrees": 6.9,
+    "yaw_degrees": 6.0
+   },
+   "sound_pcm_sha256": "6e1a200a4bdce3599858c9bdf0ad6699ca0a237824022281a60bca509a71e4fd",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "7d34a438c1aa73efd6569009ee4af80ec57715397ece9bb744a5a26301677cc7",
+   "trajectory_sha256": "b22453a3c11f96b1764c985409f50176111d56fa002f64d828b3244837ba9579"
+  },
+  "displeased2": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.94,
+   "measurement": {
+    "antenna_rad": 0.68,
+    "body_yaw_degrees": 9.3,
+    "head_z_mm": 5.9,
+    "pitch_degrees": 13.1,
+    "roll_degrees": 7.5,
+    "yaw_degrees": 18.5
+   },
+   "sound_pcm_sha256": "3926e3ddee20e3167ad3086eb685af1a27a8c518af63a68c7e03df3b501cb764",
+   "sound_seconds": 2.646,
+   "sound_source_sha256": "493fc5a0175f2595cf3127f036b4f148d6cf2c99c2b4d47482fdc44245e5df5e",
+   "trajectory_sha256": "0ae12ab79b91b93c9a8b8b92b31260865feea42c50cbf2e9cb41c002672bafd3"
+  },
+  "dizzy_spin": {
+   "dataset": "pollen-robotics/reachy-mini-dances-library",
+   "duration_seconds": 1.84,
+   "measurement": {
+    "antenna_rad": 0.79,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 0.0,
+    "pitch_degrees": 15.0,
+    "roll_degrees": 15.0,
+    "yaw_degrees": 0.0
+   },
+   "sound_pcm_sha256": null,
+   "sound_seconds": 0.0,
+   "sound_source_sha256": null,
+   "trajectory_sha256": "1b92809bb7d3332d01c1d17dbed1ed6335e8c5327c980b7336c7bce9383c6947"
+  },
+  "downcast1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 5.88,
+   "measurement": {
+    "antenna_rad": 2.76,
+    "body_yaw_degrees": 9.3,
+    "head_z_mm": 15.7,
+    "pitch_degrees": 22.5,
+    "roll_degrees": 5.5,
+    "yaw_degrees": 12.3
+   },
+   "sound_pcm_sha256": "0d1bfaaaa7942770f36c5eb85a86aa19a2c12d47ba22949a763fa824fdba675f",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "21b88c4bf013c32912a569dfd4ad29ce3cd8aad4c9566a3e8a6c694d78bffccf",
+   "trajectory_sha256": "0079878a3dbd7be21192764ae9ac7aee5c4a3e472f8cf30995e9227d123bf808"
+  },
+  "enthusiastic1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.72,
+   "measurement": {
+    "antenna_rad": 0.75,
+    "body_yaw_degrees": 9.3,
+    "head_z_mm": 20.0,
+    "pitch_degrees": 10.8,
+    "roll_degrees": 8.2,
+    "yaw_degrees": 5.7
+   },
+   "sound_pcm_sha256": "1318aa109e2ecefd300d95267062cef1135e0ff969c383dae47a665d8ae83f07",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "4d97fc85251d6e71c26210b9fbe90658bdbc87accb69b0fbe9ff8931e745a461",
+   "trajectory_sha256": "49e4c1775cc84b2bd6509863d1efa1ec303f4954f1d807fddd696fbfe6ad3a48"
+  },
+  "grateful1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.5,
+   "measurement": {
+    "antenna_rad": 0.0,
+    "body_yaw_degrees": 23.1,
+    "head_z_mm": 9.7,
+    "pitch_degrees": 5.7,
+    "roll_degrees": 5.3,
+    "yaw_degrees": 5.0
+   },
+   "sound_pcm_sha256": "d0f29f0b152d2c3f3765c4ebe4c56614c0eb510ec7b677ac1c2aadb58b83adc7",
+   "sound_seconds": 2.906,
+   "sound_source_sha256": "af0d85e43508dce54398ce18c974e386e6381ce2fac3c0cefae0cc37531b6f41",
+   "trajectory_sha256": "17ca099169b96ab01342ba88b8ca9c9591160e96807773f8d4b557a9d5d78a7f"
+  },
+  "groovy_sway_and_roll": {
+   "dataset": "pollen-robotics/reachy-mini-dances-library",
+   "duration_seconds": 1.84,
+   "measurement": {
+    "antenna_rad": 0.78,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 0.0,
+    "pitch_degrees": 0.0,
+    "roll_degrees": 15.0,
+    "yaw_degrees": 0.0
+   },
+   "sound_pcm_sha256": null,
+   "sound_seconds": 0.0,
+   "sound_source_sha256": null,
+   "trajectory_sha256": "10666cac5764d2c770865a1bb5a351b263419db4ceec60b1a0dbbdefe152d5b6"
+  },
+  "head_tilt_roll": {
+   "dataset": "pollen-robotics/reachy-mini-dances-library",
+   "duration_seconds": 1.84,
+   "measurement": {
+    "antenna_rad": 0.78,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 0.0,
+    "pitch_degrees": 0.0,
+    "roll_degrees": 15.0,
+    "yaw_degrees": 0.0
+   },
+   "sound_pcm_sha256": null,
+   "sound_seconds": 0.0,
+   "sound_source_sha256": null,
+   "trajectory_sha256": "359a33a912891e02ec4777d2749b816ac8935ce6b53ad2ca7d3cf30e474c360d"
+  },
+  "inquiring1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.14,
+   "measurement": {
+    "antenna_rad": 0.99,
+    "body_yaw_degrees": 6.9,
+    "head_z_mm": 11.4,
+    "pitch_degrees": 22.5,
+    "roll_degrees": 5.7,
+    "yaw_degrees": 6.4
+   },
+   "sound_pcm_sha256": "2c3995dde0b813e99978d6f8c18a79315f0d09c3462c2b693d46423871bbe4ed",
+   "sound_seconds": 3.268,
+   "sound_source_sha256": "246629745d2de09dc949a1556e469856b3bd711d4ee73cfaed464063012f80fe",
+   "trajectory_sha256": "a3f8b057ccebbb48c22dc6017114d6a4a77c6117989d9c93e89b7f4b8320fe0e"
+  },
+  "inquiring2": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.58,
+   "measurement": {
+    "antenna_rad": 0.24,
+    "body_yaw_degrees": 6.9,
+    "head_z_mm": 12.6,
+    "pitch_degrees": 16.4,
+    "roll_degrees": 5.1,
+    "yaw_degrees": 5.1
+   },
+   "sound_pcm_sha256": "2fb2b510f9e1a10ff45b4140b78eab5b6f26ddb5b11157957a00eb7a1f618e0c",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "65c4a48118eea8edb354475768758dd2d217fa8d4789d7d6aeca92d1c990e203",
+   "trajectory_sha256": "835a8e49b0335788ab730d052eb2fc5d08d624c22947e9108acdaa93eb67ed2e"
+  },
+  "interwoven_spirals": {
+   "dataset": "pollen-robotics/reachy-mini-dances-library",
+   "duration_seconds": 3.96,
+   "measurement": {
+    "antenna_rad": 0.79,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 0.0,
+    "pitch_degrees": 20.0,
+    "roll_degrees": 15.0,
+    "yaw_degrees": 25.0
+   },
+   "sound_pcm_sha256": null,
+   "sound_seconds": 0.0,
+   "sound_source_sha256": null,
+   "trajectory_sha256": "28d43d16ff1a9fd0e0acd0fc17d278494ca9d62cbc69f68421b1aec7eed82d7f"
+  },
+  "laughing1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 4.64,
+   "measurement": {
+    "antenna_rad": 0.36,
+    "body_yaw_degrees": 8.5,
+    "head_z_mm": 13.6,
+    "pitch_degrees": 22.5,
+    "roll_degrees": 15.1,
+    "yaw_degrees": 17.3
+   },
+   "sound_pcm_sha256": "0ca4d39794e838e50af5678e596d7a0c25fb8433008c288e00c5600eca9f8e09",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "8c2ca38fa636d85b1bea86e67e6ceb9ba570c85eb22bc78e9150ec262adbfed4",
+   "trajectory_sha256": "9ece0e9cb9ebb326b08ec0cd1b732f33c921de8b9a248b5ee8753a855370b266"
+  },
+  "laughing2": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.92,
+   "measurement": {
+    "antenna_rad": 0.22,
+    "body_yaw_degrees": 8.5,
+    "head_z_mm": 12.2,
+    "pitch_degrees": 13.0,
+    "roll_degrees": 10.3,
+    "yaw_degrees": 11.8
+   },
+   "sound_pcm_sha256": "e7dcdbd3b6e38d7630dd116cd1004bd947ed8dfc81cb91f3ab22b14a0a1fcca1",
+   "sound_seconds": 2.971,
+   "sound_source_sha256": "100ead7f2275f183fa6d12ab34935b9af8ff520088ee980bfdaf8c61eec99061",
+   "trajectory_sha256": "3ddd545e7cd903057e3dff872867e34a5d36b1d8f4ada4c653f025eeab5bea52"
+  },
+  "no_sad1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 7.04,
+   "measurement": {
+    "antenna_rad": 2.47,
+    "body_yaw_degrees": 28.1,
+    "head_z_mm": 18.2,
+    "pitch_degrees": 22.5,
+    "roll_degrees": 9.8,
+    "yaw_degrees": 11.0
+   },
+   "sound_pcm_sha256": "5a2d95bfcfdd1d65fdc4c809e3b9ca8f226bff67c1ad6f1a6f0ad344e65f76c0",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "33961c2a0d88ca44408d8c2b78747fb3d1ffac4014627759ef6572b00bdef814",
+   "trajectory_sha256": "48453d41defe1c1f0a34c87cd6155068e531e73d69d5b1d79facde81cf7e1baf"
+  },
+  "oops1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.46,
+   "measurement": {
+    "antenna_rad": 0.83,
+    "body_yaw_degrees": 18.0,
+    "head_z_mm": 20.2,
+    "pitch_degrees": 5.8,
+    "roll_degrees": 5.1,
+    "yaw_degrees": 14.6
+   },
+   "sound_pcm_sha256": "9d6eb6cadcd2d4cfbfba8b406c4725df28c8196d2b47b7ef5a30c96e998453c5",
+   "sound_seconds": 3.229,
+   "sound_source_sha256": "37e5f0668248f4e1df12ad4dbaa7af0f2ea5aa427b70f77238b0266ab1cf649b",
+   "trajectory_sha256": "661a5522740ae456add8c05e156bf186a2df6188fd8ee30a5027e46d749edaa6"
+  },
+  "oops2": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.7,
+   "measurement": {
+    "antenna_rad": 0.7,
+    "body_yaw_degrees": 18.0,
+    "head_z_mm": 20.0,
+    "pitch_degrees": 4.4,
+    "roll_degrees": 5.3,
+    "yaw_degrees": 14.9
+   },
+   "sound_pcm_sha256": "9e3aae2b9c82c5660e50aa48566d4b2b27c92e5cc85b080a4318fcc9ad486aa7",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "a3b8dcb8a99cc5dd89a4b61e82fbe3de0f0ff9ae0eba58059f42e17a3eab63d5",
+   "trajectory_sha256": "cd405a45f9a8284cbf982c8cca6653be00e0becea2d403a65251710af9a6b3cf"
+  },
+  "proud1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 3.76,
+   "measurement": {
+    "antenna_rad": 0.75,
+    "body_yaw_degrees": 18.0,
+    "head_z_mm": 2.3,
+    "pitch_degrees": 5.6,
+    "roll_degrees": 8.6,
+    "yaw_degrees": 18.7
+   },
+   "sound_pcm_sha256": "2bd3eb1dbadf10cdbb68195a4aa08feebccfaa70b883d514ab93c5a98fe356d9",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "8c8a12c091b0bfca32242ece3ed2852b82cb197d39b3a7c6b87ccd289423747d",
+   "trajectory_sha256": "6a3a692adad1b91126da9c5d64876552a4248543c184dca6f961c7a704ed3bc6"
+  },
+  "proud2": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 3.18,
+   "measurement": {
+    "antenna_rad": 0.8,
+    "body_yaw_degrees": 18.0,
+    "head_z_mm": 8.7,
+    "pitch_degrees": 22.5,
+    "roll_degrees": 13.0,
+    "yaw_degrees": 20.9
+   },
+   "sound_pcm_sha256": "383429efbc8c560762c7511d347d18ef99e06c682df084475d991e18ff15a524",
+   "sound_seconds": 3.509,
+   "sound_source_sha256": "14b5947d3c7d4216f8317bac4a41d1b6d651da205507ff6618d9f7481e06b68c",
+   "trajectory_sha256": "dfe1801d3d4fd876460b11a6ce518d846e360124d15f0b02b671431c75105d7e"
+  },
+  "resigned1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 4.74,
+   "measurement": {
+    "antenna_rad": 2.1,
+    "body_yaw_degrees": 3.2,
+    "head_z_mm": 7.3,
+    "pitch_degrees": 16.6,
+    "roll_degrees": 6.1,
+    "yaw_degrees": 11.4
+   },
+   "sound_pcm_sha256": "3feb6196535249f813d6ae9d82b6023a989d6a9edc617104bcfb66d4ea6d12fd",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "d67bee4f49a0dd579be8b7417576c6e60fe3a5ebc15fabe41d89fe9b78d3830d",
+   "trajectory_sha256": "c67e49957e99bf250642c5a198b8b12963c31bb6437bbf6ff01056e1dfc41b2b"
+  },
+  "serenity1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 4.58,
+   "measurement": {
+    "antenna_rad": 1.65,
+    "body_yaw_degrees": 1.2,
+    "head_z_mm": 3.9,
+    "pitch_degrees": 0.2,
+    "roll_degrees": 0.2,
+    "yaw_degrees": 0.1
+   },
+   "sound_pcm_sha256": "4f0cd5ec59067b9a18fcc1967c331a1cf1c1d333870be14ff01fd1a239a3c27b",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "1f47a38f1688fe37077032a0949a2ebbdb404e4b9c92b75855af07b47b59856f",
+   "trajectory_sha256": "759246affdd6c208be7606cb8fc7035906a6806845ba31ea81d3ced08eec8619"
+  },
+  "side_to_side_sway": {
+   "dataset": "pollen-robotics/reachy-mini-dances-library",
+   "duration_seconds": 1.86,
+   "measurement": {
+    "antenna_rad": 0.79,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 0.0,
+    "pitch_degrees": 0.0,
+    "roll_degrees": 0.0,
+    "yaw_degrees": 0.0
+   },
+   "sound_pcm_sha256": null,
+   "sound_seconds": 0.0,
+   "sound_source_sha256": null,
+   "trajectory_sha256": "3d0c93d182b09f866931030bc5c720c0ac9e56691f84d2c2ce423e6b0f0d1c67"
+  },
+  "simple_nod": {
+   "dataset": "pollen-robotics/reachy-mini-dances-library",
+   "duration_seconds": 1.82,
+   "measurement": {
+    "antenna_rad": 0.79,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 0.0,
+    "pitch_degrees": 20.0,
+    "roll_degrees": 0.0,
+    "yaw_degrees": 0.0
+   },
+   "sound_pcm_sha256": null,
+   "sound_seconds": 0.0,
+   "sound_source_sha256": null,
+   "trajectory_sha256": "3f4dd31fdcc48691386ae562bb0f53fbb7f7ec7e5969fdd0edb4d72a1ba19d50"
+  },
+  "success1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.26,
+   "measurement": {
+    "antenna_rad": 1.5,
+    "body_yaw_degrees": 8.4,
+    "head_z_mm": 19.9,
+    "pitch_degrees": 10.3,
+    "roll_degrees": 3.6,
+    "yaw_degrees": 4.7
+   },
+   "sound_pcm_sha256": "1184e5b3618dd8cdf9a8a38aef43c322aa087b2e0f45f8bd1be6a2353afc783e",
+   "sound_seconds": 2.846,
+   "sound_source_sha256": "449e499283a496428dc9d997cbb1f0958305c97cc3a46aa5aba85cc8b75b26a7",
+   "trajectory_sha256": "c319b0c13c867f13b5200621662034c482e3ad079193f4ba5478a793f4c1cf11"
+  },
+  "success2": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.42,
+   "measurement": {
+    "antenna_rad": 0.33,
+    "body_yaw_degrees": 8.4,
+    "head_z_mm": 18.0,
+    "pitch_degrees": 8.3,
+    "roll_degrees": 20.4,
+    "yaw_degrees": 10.2
+   },
+   "sound_pcm_sha256": "27e9aa386fc62939cb82a41102fc3e4c6876b34e30ba1132252c09440e4e56f6",
+   "sound_seconds": 2.928,
+   "sound_source_sha256": "85e912823839d0a5fbbe0473b47081a546a1e0a23f90befd769ee7cb4ebcaa05",
+   "trajectory_sha256": "11bc930f8eef02db53eedc319372ecaf6e54dcf1a3806ce06526434ce4a68f1b"
+  },
+  "surprised1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.48,
+   "measurement": {
+    "antenna_rad": 2.08,
+    "body_yaw_degrees": 8.4,
+    "head_z_mm": 16.4,
+    "pitch_degrees": 4.6,
+    "roll_degrees": 1.8,
+    "yaw_degrees": 15.2
+   },
+   "sound_pcm_sha256": "530c0f7b28471e76e9af771df4f3f0a5f08b7269b7cae9fa0e7da8b6655e2c5c",
+   "sound_seconds": 3.098,
+   "sound_source_sha256": "dd36fc42c783156034942df7a9d996fc9dcd492bf0624a000f076aa09a76f7da",
+   "trajectory_sha256": "0a85b55d4b2ef686efb42b608556cdba0f7691cce4a66e54f2a79b6fe425e0db"
+  },
+  "thoughtful2": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 5.46,
+   "measurement": {
+    "antenna_rad": 0.21,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 9.3,
+    "pitch_degrees": 22.5,
+    "roll_degrees": 8.8,
+    "yaw_degrees": 3.1
+   },
+   "sound_pcm_sha256": "4515d34d5c43adbd1e7a708a0a41539e32df100f290245d30209b7c89841404b",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "5f91f94d182bf8f94dc3057d4dfc44da09f4762dae3695c1c70f12c21e7c9c9f",
+   "trajectory_sha256": "fb07c774e2f52d098833e23ee43dece8adf7c85951bcdce5481d8e38fc2f0b0a"
+  },
+  "uh_huh_tilt": {
+   "dataset": "pollen-robotics/reachy-mini-dances-library",
+   "duration_seconds": 1.82,
+   "measurement": {
+    "antenna_rad": 0.79,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 0.0,
+    "pitch_degrees": 15.0,
+    "roll_degrees": 15.0,
+    "yaw_degrees": 0.0
+   },
+   "sound_pcm_sha256": null,
+   "sound_seconds": 0.0,
+   "sound_source_sha256": null,
+   "trajectory_sha256": "f13595bd1cbbe46d160772198ff76d8d17ae20d37e5fc16fde046e4e2b2a331c"
+  },
+  "understanding1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 3.94,
+   "measurement": {
+    "antenna_rad": 0.73,
+    "body_yaw_degrees": 1.0,
+    "head_z_mm": 20.0,
+    "pitch_degrees": 14.9,
+    "roll_degrees": 11.1,
+    "yaw_degrees": 5.1
+   },
+   "sound_pcm_sha256": "4c898609b6d546e930ff8ef9110f58c95114aec0549663f7743a730a438b6b2a",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "db0ff42996d474f51a0c4fcae67c85b0ac283a81d231e74780bdb3351b86c922",
+   "trajectory_sha256": "75a1341acec63c421bda3b1302aeac8117eecf281d30b0f34a458b3ec973b37a"
+  },
+  "understanding2": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 2.62,
+   "measurement": {
+    "antenna_rad": 0.22,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 17.3,
+    "pitch_degrees": 21.1,
+    "roll_degrees": 8.7,
+    "yaw_degrees": 3.4
+   },
+   "sound_pcm_sha256": "dd9477bbb4a532c19fe39b4400ce8781795e92d00fb1ca9e74b03cb0c394900b",
+   "sound_seconds": 2.91,
+   "sound_source_sha256": "7b4b481cb3aa7f8258d81b31e5c0e1a200bf93204b8c684ef90819e561466f3c",
+   "trajectory_sha256": "78294e3e9b71a590d488e9578a0c1b123ad4c6236a3a4af8ef4a74707a2cf4e6"
+  },
+  "welcoming1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 3.46,
+   "measurement": {
+    "antenna_rad": 1.18,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 11.1,
+    "pitch_degrees": 6.1,
+    "roll_degrees": 18.4,
+    "yaw_degrees": 3.2
+   },
+   "sound_pcm_sha256": "fc53cd234784bb83f9154a0504274a4e55f711dfa4ee7da0539221cc4596e96c",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "c08aba92a5118f38f78d8d63ed615575827c94b6d698870d52b582b832f63fe2",
+   "trajectory_sha256": "abeb5233b28118c66111875345d441e76ae54346a4e79a25914d07dcc1aedced"
+  },
+  "yeah_nod": {
+   "dataset": "pollen-robotics/reachy-mini-dances-library",
+   "duration_seconds": 1.86,
+   "measurement": {
+    "antenna_rad": 0.35,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 0.0,
+    "pitch_degrees": 15.0,
+    "roll_degrees": 0.0,
+    "yaw_degrees": 0.0
+   },
+   "sound_pcm_sha256": null,
+   "sound_seconds": 0.0,
+   "sound_source_sha256": null,
+   "trajectory_sha256": "e646a1faf9e32b20bc159a8414cfcc8383a0b9a9d315b19fc61ec884eeeb308f"
+  },
+  "yes1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 3.4,
+   "measurement": {
+    "antenna_rad": 0.51,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 20.0,
+    "pitch_degrees": 22.5,
+    "roll_degrees": 5.3,
+    "yaw_degrees": 8.2
+   },
+   "sound_pcm_sha256": "935915e67cf07a08d3c62d8f25f1d6b014b836e0aff13026fecc8bdf5a23897b",
+   "sound_seconds": 3.946,
+   "sound_source_sha256": "bb3ef7b88636b83f9b7d32674f6085d8d3fc23cef7928a6c30430d51d2feb143",
+   "trajectory_sha256": "b355cabc9c7ef844055b2b3bb96ca914118fab1c842429e724f512852aa47568"
+  },
+  "yes_sad1": {
+   "dataset": "pollen-robotics/reachy-mini-emotions-library",
+   "duration_seconds": 5.08,
+   "measurement": {
+    "antenna_rad": 2.19,
+    "body_yaw_degrees": 0.0,
+    "head_z_mm": 20.0,
+    "pitch_degrees": 22.5,
+    "roll_degrees": 6.1,
+    "yaw_degrees": 16.2
+   },
+   "sound_pcm_sha256": "d9b674243aa150e0d07e46966fed0db7446b26a9b2172e3eb44ada312c3dec58",
+   "sound_seconds": 4.0,
+   "sound_source_sha256": "e750f04d7879a8849f9906fc28ac313e5d0104c311c19668d026c46412bcadfc",
+   "trajectory_sha256": "f1c80cbb282987ee7707d2850247da9c265e28f53c16b56df69ecafa9869941b"
+  }
+ }
+}

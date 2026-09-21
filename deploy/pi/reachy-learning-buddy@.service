@@ -1,0 +1,32 @@
+[Unit]
+Description=Reachy Learning Buddy for %i (loopback-only)
+After=network-online.target user@%U.service
+Wants=network-online.target user@%U.service
+StartLimitIntervalSec=60
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=%i
+Group=%i
+WorkingDirectory=/opt/reachy-learning-buddy
+EnvironmentFile=/etc/reachy-learning-buddy/environment
+Environment=UV_CACHE_DIR=/home/%i/.local/share/reachy-learning-buddy/uv-cache
+# Reachy's speaker/microphone use the selected account's PipeWire session.
+Environment=XDG_RUNTIME_DIR=/run/user/%U
+ExecStart=/home/%i/.local/bin/uv run --no-sync reachy-learning-buddy
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=20
+KillSignal=SIGINT
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=full
+ProtectHome=read-only
+ReadWritePaths=/home/%i/.local/share/reachy-learning-buddy
+CapabilityBoundingSet=
+AmbientCapabilities=
+
+[Install]
+WantedBy=multi-user.target

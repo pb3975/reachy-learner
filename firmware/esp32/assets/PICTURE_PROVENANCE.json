@@ -1,0 +1,1068 @@
+{
+  "source_font": "/usr/share/fonts/noto/NotoColorEmoji.ttf",
+  "source_font_sha256": "72a635cb3d2f3524c51620cdde406b217204e8a6a06c6a096ff8ed4b5fd6e27b",
+  "source_package": "noto-fonts-emoji 1:2.051-1",
+  "source_license": "SIL Open Font License 1.1 (OFL-1.1)",
+  "source_url": "https://github.com/googlefonts/noto-emoji",
+  "renderer": "Version: ImageMagick 7.1.2-30 Q16-HDRI x86_64 7d45ed032:20260823 https://imagemagick.org",
+  "conversion": "ImageMagick 7 pango rendering of the installed Noto Color Emoji bitmap font at 109 pt, trimmed, fitted and centred on a square canvas, exported as straight-alpha RGBA8888; the 64 px size is packed to LVGL LV_IMG_CF_TRUE_COLOR_ALPHA (RGB565 little-endian + 8-bit alpha) and the 120 px size is quantised without dithering to at most 255 opaque colours and packed to LVGL LV_IMG_CF_INDEXED_8BIT (256-entry BGRA palette + one index per pixel)",
+  "sizes": [
+    64,
+    120
+  ],
+  "formats": {
+    "64": "rgb565a",
+    "120": "indexed8"
+  },
+  "bytes_per_pixel": {
+    "rgb565a": 3,
+    "indexed8": 1
+  },
+  "palette_bytes": 1024,
+  "assets": [
+    {
+      "name": "apple",
+      "emoji": "🍎",
+      "codepoints": [
+        "U+1F34E"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/apple-64.bin",
+      "output_sha256": "f3ce5c279d7db3690900ec2c23bfff56e52df2dc6d8ea975a8418d8596fb746c",
+      "bytes": 12288
+    },
+    {
+      "name": "apple",
+      "emoji": "🍎",
+      "codepoints": [
+        "U+1F34E"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/apple-120.bin",
+      "output_sha256": "ee0906ce1e98978ea39c8cc1a789a652c1497a75f04ae20b118a782c075c4328",
+      "bytes": 15424
+    },
+    {
+      "name": "ball",
+      "emoji": "⚽",
+      "codepoints": [
+        "U+26BD"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/ball-64.bin",
+      "output_sha256": "5dc7cdd972337ced63d55ba38b4bbe0b882a5169b725598bbcac57b14661940d",
+      "bytes": 12288
+    },
+    {
+      "name": "ball",
+      "emoji": "⚽",
+      "codepoints": [
+        "U+26BD"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/ball-120.bin",
+      "output_sha256": "1d4eb9e713b077c7039af4bf445c90d98e9836f9dfa9218479edb9917e073493",
+      "bytes": 15424
+    },
+    {
+      "name": "balloon",
+      "emoji": "🎈",
+      "codepoints": [
+        "U+1F388"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/balloon-64.bin",
+      "output_sha256": "e9b62335617caaec8a362af8dec0a9948718ba207b10aea0b299202d326d87d6",
+      "bytes": 12288
+    },
+    {
+      "name": "balloon",
+      "emoji": "🎈",
+      "codepoints": [
+        "U+1F388"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/balloon-120.bin",
+      "output_sha256": "5a055dcf991d467ab1ffaec23a99e8b8cdb50045322ab7c259ea243accbf7eda",
+      "bytes": 15424
+    },
+    {
+      "name": "bat",
+      "emoji": "🦇",
+      "codepoints": [
+        "U+1F987"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/bat-64.bin",
+      "output_sha256": "a2a992efa1410f76e5481728cc37fd3399a3e18cfa02901252ed83d827cba6f5",
+      "bytes": 12288
+    },
+    {
+      "name": "bat",
+      "emoji": "🦇",
+      "codepoints": [
+        "U+1F987"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/bat-120.bin",
+      "output_sha256": "f92c8da7eca5af20beb56202415a4bb5f4c3d7159d8cfab4a281070e437074da",
+      "bytes": 15424
+    },
+    {
+      "name": "bed",
+      "emoji": "🛏️",
+      "codepoints": [
+        "U+1F6CF",
+        "U+FE0F"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/bed-64.bin",
+      "output_sha256": "79d8faade4dd17f6d8e73e6a50aad24d9b227aaa257bd3c903de5c0e8f8d35fb",
+      "bytes": 12288
+    },
+    {
+      "name": "bed",
+      "emoji": "🛏️",
+      "codepoints": [
+        "U+1F6CF",
+        "U+FE0F"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/bed-120.bin",
+      "output_sha256": "c136613d9bd9f8c852767d7ba5d466e5758ae0d12413d076e6bde5e7b03cff7f",
+      "bytes": 15424
+    },
+    {
+      "name": "bin",
+      "emoji": "🗑️",
+      "codepoints": [
+        "U+1F5D1",
+        "U+FE0F"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/bin-64.bin",
+      "output_sha256": "3c73aef8c6573854ff233862812e5e38d4504444fc5950187033aa6032dbd908",
+      "bytes": 12288
+    },
+    {
+      "name": "bin",
+      "emoji": "🗑️",
+      "codepoints": [
+        "U+1F5D1",
+        "U+FE0F"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/bin-120.bin",
+      "output_sha256": "136fd9932903d14d9e612bcacff605f3afad854239125ab13265ec68d07ec07d",
+      "bytes": 15424
+    },
+    {
+      "name": "box",
+      "emoji": "📦",
+      "codepoints": [
+        "U+1F4E6"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/box-64.bin",
+      "output_sha256": "c3981521112af9b6161c6a6f17e3aa2dc2ef8e2ec1275e8a06e9a41e56bef8aa",
+      "bytes": 12288
+    },
+    {
+      "name": "box",
+      "emoji": "📦",
+      "codepoints": [
+        "U+1F4E6"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/box-120.bin",
+      "output_sha256": "2f3faf89e438b8e165c4242c349890aef1ce4ad919776f946272ea9fcea65dac",
+      "bytes": 15424
+    },
+    {
+      "name": "bug",
+      "emoji": "🐛",
+      "codepoints": [
+        "U+1F41B"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/bug-64.bin",
+      "output_sha256": "d444e20c821d36bafb3a13710306e9dc8f52c89d7901cd28caeab9621a5c414d",
+      "bytes": 12288
+    },
+    {
+      "name": "bug",
+      "emoji": "🐛",
+      "codepoints": [
+        "U+1F41B"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/bug-120.bin",
+      "output_sha256": "398f75e621f478f7dd1edb4aebc8526dfe7a4ae702ffdde3513081c966a0857b",
+      "bytes": 15424
+    },
+    {
+      "name": "bus",
+      "emoji": "🚌",
+      "codepoints": [
+        "U+1F68C"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/bus-64.bin",
+      "output_sha256": "57e3ce0403b02566a99322b6f82de4120e2fb361d981ff63f9d5c2eab3ce7f6d",
+      "bytes": 12288
+    },
+    {
+      "name": "bus",
+      "emoji": "🚌",
+      "codepoints": [
+        "U+1F68C"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/bus-120.bin",
+      "output_sha256": "367331cb3ff1b645959f540c8ca04b9bf49ca4b13ffefd871888bcd679f33717",
+      "bytes": 15424
+    },
+    {
+      "name": "can",
+      "emoji": "🥫",
+      "codepoints": [
+        "U+1F96B"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/can-64.bin",
+      "output_sha256": "68ea0af47bd17ab0a6113a06b1889e18e6da09eebb88f4b42b8444ed48dd43b5",
+      "bytes": 12288
+    },
+    {
+      "name": "can",
+      "emoji": "🥫",
+      "codepoints": [
+        "U+1F96B"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/can-120.bin",
+      "output_sha256": "f05d2277886cbfd4b894ebd80703b95fbd53e7b2da6a84a5eefa55470853b9d7",
+      "bytes": 15424
+    },
+    {
+      "name": "cat",
+      "emoji": "🐱",
+      "codepoints": [
+        "U+1F431"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/cat-64.bin",
+      "output_sha256": "614306850209860c357452bc8ee676294d0c9137fde0753c43f061afb43f3371",
+      "bytes": 12288
+    },
+    {
+      "name": "cat",
+      "emoji": "🐱",
+      "codepoints": [
+        "U+1F431"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/cat-120.bin",
+      "output_sha256": "c014b1f0a193bdf8716376c7777826ce7bf43b2df3f9fc8fb78f3d9d63c5506f",
+      "bytes": 15424
+    },
+    {
+      "name": "cup",
+      "emoji": "🥤",
+      "codepoints": [
+        "U+1F964"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/cup-64.bin",
+      "output_sha256": "8d3adc523a2649485d5a6f13a0e49eaf070244a42bbe8740e13059a2c28dafee",
+      "bytes": 12288
+    },
+    {
+      "name": "cup",
+      "emoji": "🥤",
+      "codepoints": [
+        "U+1F964"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/cup-120.bin",
+      "output_sha256": "58275809bcea02b1c87d06dce97b34002e126ac58efbe671e7058e3cf6b94fa7",
+      "bytes": 15424
+    },
+    {
+      "name": "dog",
+      "emoji": "🐶",
+      "codepoints": [
+        "U+1F436"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/dog-64.bin",
+      "output_sha256": "c74dc1ff3c740c46eac1f122ceac73a3364d7760c116a3e2f64c0c8431e1a134",
+      "bytes": 12288
+    },
+    {
+      "name": "dog",
+      "emoji": "🐶",
+      "codepoints": [
+        "U+1F436"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/dog-120.bin",
+      "output_sha256": "266221c3ef2428871dbcca485782aee93aed972cc9b6f4c46fc35f37d25b2f4e",
+      "bytes": 15424
+    },
+    {
+      "name": "egg",
+      "emoji": "🥚",
+      "codepoints": [
+        "U+1F95A"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/egg-64.bin",
+      "output_sha256": "f16f2ef9a16e84d7e2359d3b60a1fe2a52ae45388495db0a1484260211bbbf5d",
+      "bytes": 12288
+    },
+    {
+      "name": "egg",
+      "emoji": "🥚",
+      "codepoints": [
+        "U+1F95A"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/egg-120.bin",
+      "output_sha256": "ddc2faa9c8574ac6e20c58a6aec16ae0499cc096bec33c46ca2994bb61b9208f",
+      "bytes": 15424
+    },
+    {
+      "name": "fish",
+      "emoji": "🐟",
+      "codepoints": [
+        "U+1F41F"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/fish-64.bin",
+      "output_sha256": "1e2dc772247fc76d0719d13d5434e4cea1d726436b5f59a135958d720a7d5314",
+      "bytes": 12288
+    },
+    {
+      "name": "fish",
+      "emoji": "🐟",
+      "codepoints": [
+        "U+1F41F"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/fish-120.bin",
+      "output_sha256": "0d83a42dd65d1309f5c762e847768a2633dd448512029bf10dceda38a95fe67d",
+      "bytes": 15424
+    },
+    {
+      "name": "fox",
+      "emoji": "🦊",
+      "codepoints": [
+        "U+1F98A"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/fox-64.bin",
+      "output_sha256": "0151c6b24a2ff216cc8aef1b39167bb717c6880047cf892e2fdfede098d574eb",
+      "bytes": 12288
+    },
+    {
+      "name": "fox",
+      "emoji": "🦊",
+      "codepoints": [
+        "U+1F98A"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/fox-120.bin",
+      "output_sha256": "39217fddb56337940998290973ec34f7e5c352c6ff61149b8194ed197329f9ce",
+      "bytes": 15424
+    },
+    {
+      "name": "goat",
+      "emoji": "🐐",
+      "codepoints": [
+        "U+1F410"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/goat-64.bin",
+      "output_sha256": "9c355778022f130c6f5b5bf6e061cea15685ead411bbf446b030b363abf6d515",
+      "bytes": 12288
+    },
+    {
+      "name": "goat",
+      "emoji": "🐐",
+      "codepoints": [
+        "U+1F410"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/goat-120.bin",
+      "output_sha256": "e90c8dd84c2e9c49f3884e1e1c4d745c0205469fa748e6199e19aa5373078c81",
+      "bytes": 15424
+    },
+    {
+      "name": "hat",
+      "emoji": "🎩",
+      "codepoints": [
+        "U+1F3A9"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/hat-64.bin",
+      "output_sha256": "327bfdff9efb29687c866471eaf2296fbe7cb00e26ea009516e8a7e0a23846f4",
+      "bytes": 12288
+    },
+    {
+      "name": "hat",
+      "emoji": "🎩",
+      "codepoints": [
+        "U+1F3A9"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/hat-120.bin",
+      "output_sha256": "9d22939c422da07200a58ad8a333c95f8053eb10ced9478baea99ba55b89b495",
+      "bytes": 15424
+    },
+    {
+      "name": "hen",
+      "emoji": "🐔",
+      "codepoints": [
+        "U+1F414"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/hen-64.bin",
+      "output_sha256": "7a5ef72300cd1868f8c2024bb89b5b2c816803def429d4185ab6010b736609b4",
+      "bytes": 12288
+    },
+    {
+      "name": "hen",
+      "emoji": "🐔",
+      "codepoints": [
+        "U+1F414"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/hen-120.bin",
+      "output_sha256": "2f752458c0defdcdaeb361eb1678d7e6392a04624596ad3d8da86a35ac1fac3d",
+      "bytes": 15424
+    },
+    {
+      "name": "insect",
+      "emoji": "🐜",
+      "codepoints": [
+        "U+1F41C"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/insect-64.bin",
+      "output_sha256": "27f46a3ee39b793da8afd62bd96e0331c7dc215f94a9a4426ba7e52b0f7f4903",
+      "bytes": 12288
+    },
+    {
+      "name": "insect",
+      "emoji": "🐜",
+      "codepoints": [
+        "U+1F41C"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/insect-120.bin",
+      "output_sha256": "66afe52a4d932f1621479dc78eb5ba08f674e8877400e298cc3dd9bf3c6822a0",
+      "bytes": 15424
+    },
+    {
+      "name": "jet",
+      "emoji": "✈️",
+      "codepoints": [
+        "U+2708",
+        "U+FE0F"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/jet-64.bin",
+      "output_sha256": "b641971cc6c0df716c7f334ee17e3c4549010bb91c751ae796c025f6e16bb458",
+      "bytes": 12288
+    },
+    {
+      "name": "jet",
+      "emoji": "✈️",
+      "codepoints": [
+        "U+2708",
+        "U+FE0F"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/jet-120.bin",
+      "output_sha256": "e3be34a8d8a4e8dd7308fc8fc8d7d28f00989dc3df8ca3b85cddb7f8de9e00e1",
+      "bytes": 15424
+    },
+    {
+      "name": "juice",
+      "emoji": "🧃",
+      "codepoints": [
+        "U+1F9C3"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/juice-64.bin",
+      "output_sha256": "76683ae9a05e728563f095fb93d6454e15a161f21af48b79b5d63b60372ba58b",
+      "bytes": 12288
+    },
+    {
+      "name": "juice",
+      "emoji": "🧃",
+      "codepoints": [
+        "U+1F9C3"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/juice-120.bin",
+      "output_sha256": "6052dba9b5de16b84bfab68747c57abc02afe2c968a6a05ba929a0277e581527",
+      "bytes": 15424
+    },
+    {
+      "name": "key",
+      "emoji": "🔑",
+      "codepoints": [
+        "U+1F511"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/key-64.bin",
+      "output_sha256": "e35d649c52a72a93837e5c99518771e30a9594998eb5436305a299d9d4698493",
+      "bytes": 12288
+    },
+    {
+      "name": "key",
+      "emoji": "🔑",
+      "codepoints": [
+        "U+1F511"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/key-120.bin",
+      "output_sha256": "7e15b6256a7545f0cb34b121dfcf8684e4eb52fab612bfb38e7a19ffeda91f00",
+      "bytes": 15424
+    },
+    {
+      "name": "leaf",
+      "emoji": "🍃",
+      "codepoints": [
+        "U+1F343"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/leaf-64.bin",
+      "output_sha256": "796b9cd09512ed5033bdfa5f3289bd89831a3b3929fb4b6afd8bce06bd529c55",
+      "bytes": 12288
+    },
+    {
+      "name": "leaf",
+      "emoji": "🍃",
+      "codepoints": [
+        "U+1F343"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/leaf-120.bin",
+      "output_sha256": "ac0d382abd4bcaed95929eb3f0590b13068b7c81ffb8e5c4b85089f91bd8dec9",
+      "bytes": 15424
+    },
+    {
+      "name": "log",
+      "emoji": "🪵",
+      "codepoints": [
+        "U+1FAB5"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/log-64.bin",
+      "output_sha256": "08a2a0824fad51fb0b9114c473a5bd1b74de70a2c840103dfdc8a032cbc40152",
+      "bytes": 12288
+    },
+    {
+      "name": "log",
+      "emoji": "🪵",
+      "codepoints": [
+        "U+1FAB5"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/log-120.bin",
+      "output_sha256": "86d2c0fbd578ae985cdc2db8c756a2a1fc6a31a52d4e155e6443763da293119e",
+      "bytes": 15424
+    },
+    {
+      "name": "moon",
+      "emoji": "🌙",
+      "codepoints": [
+        "U+1F319"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/moon-64.bin",
+      "output_sha256": "1661fe5adfc2de42015c2f5a595f4f1237925490fbb0067625ac4a780c0d1f12",
+      "bytes": 12288
+    },
+    {
+      "name": "moon",
+      "emoji": "🌙",
+      "codepoints": [
+        "U+1F319"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/moon-120.bin",
+      "output_sha256": "fa60bfc907e4f83d523ded2fb0836081c261e9f113b5beece7b15df4eda8928b",
+      "bytes": 15424
+    },
+    {
+      "name": "mug",
+      "emoji": "☕",
+      "codepoints": [
+        "U+2615"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/mug-64.bin",
+      "output_sha256": "c2a51371b1fc3ee8f858bf178cd3b01a21a47f9bf42188d2d23bd7e5576a5fa1",
+      "bytes": 12288
+    },
+    {
+      "name": "mug",
+      "emoji": "☕",
+      "codepoints": [
+        "U+2615"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/mug-120.bin",
+      "output_sha256": "2d4b094ea1e3fc7ccc9049710ef3b1e3efadcee51fa7e99c2fb0a90d8d3cc54f",
+      "bytes": 15424
+    },
+    {
+      "name": "net",
+      "emoji": "🥅",
+      "codepoints": [
+        "U+1F945"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/net-64.bin",
+      "output_sha256": "929711ffc65c0fceaa4e16c938dfa5579ae51eab6ec23cab3ba8263d2a9f900d",
+      "bytes": 12288
+    },
+    {
+      "name": "net",
+      "emoji": "🥅",
+      "codepoints": [
+        "U+1F945"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/net-120.bin",
+      "output_sha256": "09f20d5c77cd422de323d1174d86e820adad9267525e264840a6be0b2845bc1c",
+      "bytes": 15424
+    },
+    {
+      "name": "nose",
+      "emoji": "👃",
+      "codepoints": [
+        "U+1F443"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/nose-64.bin",
+      "output_sha256": "95d99bf885768452f162f1c895cf814b9443c238cfaee9c03dd1b68ba3ca8840",
+      "bytes": 12288
+    },
+    {
+      "name": "nose",
+      "emoji": "👃",
+      "codepoints": [
+        "U+1F443"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/nose-120.bin",
+      "output_sha256": "cc288c027d9346bdb62503087bf55a818e2dc7c9f81464ad42b3101cb19b1368",
+      "bytes": 15424
+    },
+    {
+      "name": "octopus",
+      "emoji": "🐙",
+      "codepoints": [
+        "U+1F419"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/octopus-64.bin",
+      "output_sha256": "211f38b3e8502ca2c5fd86a91b08b796816092ab2f1b6dbea0adff99fc4e70c5",
+      "bytes": 12288
+    },
+    {
+      "name": "octopus",
+      "emoji": "🐙",
+      "codepoints": [
+        "U+1F419"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/octopus-120.bin",
+      "output_sha256": "48ec9f62c1a02c04a4fffed8c226573ead233f5d9908e4f7372415af58e2195b",
+      "bytes": 15424
+    },
+    {
+      "name": "pen",
+      "emoji": "🖊️",
+      "codepoints": [
+        "U+1F58A",
+        "U+FE0F"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/pen-64.bin",
+      "output_sha256": "02a0904b61478a6852af746cacfbe295fd2f21fce2a434232e87950ba0a12e69",
+      "bytes": 12288
+    },
+    {
+      "name": "pen",
+      "emoji": "🖊️",
+      "codepoints": [
+        "U+1F58A",
+        "U+FE0F"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/pen-120.bin",
+      "output_sha256": "038bfede291ccfd550cadc920d22d5724ba774fdc24571f43ca2b3b73fd77222",
+      "bytes": 15424
+    },
+    {
+      "name": "pig",
+      "emoji": "🐷",
+      "codepoints": [
+        "U+1F437"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/pig-64.bin",
+      "output_sha256": "b75929ec574be5ad0ab9bf2ee5482931bbda7d8bfbd8ff1f5702bc64c95d5a26",
+      "bytes": 12288
+    },
+    {
+      "name": "pig",
+      "emoji": "🐷",
+      "codepoints": [
+        "U+1F437"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/pig-120.bin",
+      "output_sha256": "f860af2968abb30dff1961b0f362467695219a76135cb93e9844049484d9ee23",
+      "bytes": 15424
+    },
+    {
+      "name": "pin",
+      "emoji": "📌",
+      "codepoints": [
+        "U+1F4CC"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/pin-64.bin",
+      "output_sha256": "4af71f5753a37e8490cfd6baeea1e304f84158d03780305cfc3331ff00f3ba84",
+      "bytes": 12288
+    },
+    {
+      "name": "pin",
+      "emoji": "📌",
+      "codepoints": [
+        "U+1F4CC"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/pin-120.bin",
+      "output_sha256": "e97cd843b76b586fb4d889449a03d78ce594ccc9ec17984c4fe420818f68f2c5",
+      "bytes": 15424
+    },
+    {
+      "name": "queen",
+      "emoji": "👑",
+      "codepoints": [
+        "U+1F451"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/queen-64.bin",
+      "output_sha256": "a62822ec804293cba4fbe7bd9246e2eac5c0937b47d836bcfe4baac4b125f551",
+      "bytes": 12288
+    },
+    {
+      "name": "queen",
+      "emoji": "👑",
+      "codepoints": [
+        "U+1F451"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/queen-120.bin",
+      "output_sha256": "3e9a86429fff40c5154b30857ff015938ee3adf0927a05c87f2f5f7055ee5a0b",
+      "bytes": 15424
+    },
+    {
+      "name": "ring",
+      "emoji": "💍",
+      "codepoints": [
+        "U+1F48D"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/ring-64.bin",
+      "output_sha256": "047a9973f8445b3a5e20ef2951d8752db868b52e647e664e56878542c7f76583",
+      "bytes": 12288
+    },
+    {
+      "name": "ring",
+      "emoji": "💍",
+      "codepoints": [
+        "U+1F48D"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/ring-120.bin",
+      "output_sha256": "604d2004b66049388028a099cb59307f17cde133f85d45df2b4e8d1c5ad615e3",
+      "bytes": 15424
+    },
+    {
+      "name": "star",
+      "emoji": "⭐",
+      "codepoints": [
+        "U+2B50"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/star-64.bin",
+      "output_sha256": "03be9e6e16012ad4fa1987d7073e08981af1c8e6ff7952d23528ceb96ce3e735",
+      "bytes": 12288
+    },
+    {
+      "name": "star",
+      "emoji": "⭐",
+      "codepoints": [
+        "U+2B50"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/star-120.bin",
+      "output_sha256": "8745f6e05d66d81e9a9072ba32c096a3ffce355a2f9c4e61736724d8c7c94b9f",
+      "bytes": 15424
+    },
+    {
+      "name": "sun",
+      "emoji": "☀️",
+      "codepoints": [
+        "U+2600",
+        "U+FE0F"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/sun-64.bin",
+      "output_sha256": "b0fcd923a87b92a3d35340e03547655b26dd7ed9f4d4b5324d075aa0b9302a4d",
+      "bytes": 12288
+    },
+    {
+      "name": "sun",
+      "emoji": "☀️",
+      "codepoints": [
+        "U+2600",
+        "U+FE0F"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/sun-120.bin",
+      "output_sha256": "57d14571787eda665de5fbd85a2df8b23a6890a368f5bdcbd5037b49228c0ea6",
+      "bytes": 15424
+    },
+    {
+      "name": "turtle",
+      "emoji": "🐢",
+      "codepoints": [
+        "U+1F422"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/turtle-64.bin",
+      "output_sha256": "a24606d0d83430294f439e3e63536833f17c1f3275a8402eb4bbaaf445258255",
+      "bytes": 12288
+    },
+    {
+      "name": "turtle",
+      "emoji": "🐢",
+      "codepoints": [
+        "U+1F422"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/turtle-120.bin",
+      "output_sha256": "6cc0a02426d42c1ad6c1eb86dae73a23d287059ae8c81bd6eebb1800701cfe18",
+      "bytes": 15424
+    },
+    {
+      "name": "umbrella",
+      "emoji": "☂️",
+      "codepoints": [
+        "U+2602",
+        "U+FE0F"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/umbrella-64.bin",
+      "output_sha256": "c972101cf6ae709f792bf32ac35bdbd6762cbf0953b1da3a6b31480120595315",
+      "bytes": 12288
+    },
+    {
+      "name": "umbrella",
+      "emoji": "☂️",
+      "codepoints": [
+        "U+2602",
+        "U+FE0F"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/umbrella-120.bin",
+      "output_sha256": "240d4199c3140d5fdda0318653fdbd3a17e8c9ebc574ee40becfe163487bbe41",
+      "bytes": 15424
+    },
+    {
+      "name": "van",
+      "emoji": "🚐",
+      "codepoints": [
+        "U+1F690"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/van-64.bin",
+      "output_sha256": "f8c1a639ef591ea0cf88863dc8006499e9eadd6113d8d49380fdba83b0e7aa2f",
+      "bytes": 12288
+    },
+    {
+      "name": "van",
+      "emoji": "🚐",
+      "codepoints": [
+        "U+1F690"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/van-120.bin",
+      "output_sha256": "ff48e628590e7e6f49c8330d2b0cf2e8bdbc532f062c44c760f78ce9737afd72",
+      "bytes": 15424
+    },
+    {
+      "name": "watch",
+      "emoji": "⌚",
+      "codepoints": [
+        "U+231A"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/watch-64.bin",
+      "output_sha256": "6ebee72cdbb73d9187117443bb5ec68112e5a6483f18cbf974033c3a9147acf9",
+      "bytes": 12288
+    },
+    {
+      "name": "watch",
+      "emoji": "⌚",
+      "codepoints": [
+        "U+231A"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/watch-120.bin",
+      "output_sha256": "633e6c2471b434faa5786918322dd2bc08ace70f889233605d0e29139cb34702",
+      "bytes": 15424
+    },
+    {
+      "name": "yarn",
+      "emoji": "🧶",
+      "codepoints": [
+        "U+1F9F6"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/yarn-64.bin",
+      "output_sha256": "96d673eca0019e22f043c221d1c783ee75463f8e1cc73dd41d41f28eaed02159",
+      "bytes": 12288
+    },
+    {
+      "name": "yarn",
+      "emoji": "🧶",
+      "codepoints": [
+        "U+1F9F6"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/yarn-120.bin",
+      "output_sha256": "fa81fd5a49e0b72ccbc0443bbaa41b961cf57c86c8f1bddb9305e70bc2406551",
+      "bytes": 15424
+    },
+    {
+      "name": "zebra",
+      "emoji": "🦓",
+      "codepoints": [
+        "U+1F993"
+      ],
+      "size": 64,
+      "format": "rgb565a",
+      "output": "firmware/esp32/main/assets/pictures/zebra-64.bin",
+      "output_sha256": "ed46efd2a1f6eadd8a82152ef2132ef50ce4b65888da66ca8612b079f6799a15",
+      "bytes": 12288
+    },
+    {
+      "name": "zebra",
+      "emoji": "🦓",
+      "codepoints": [
+        "U+1F993"
+      ],
+      "size": 120,
+      "format": "indexed8",
+      "output": "firmware/esp32/main/assets/pictures/zebra-120.bin",
+      "output_sha256": "5c9c6ca8aff320b7f051b86aacda7d1a9aeb642e091b382c1063de4d36a330fa",
+      "bytes": 15424
+    }
+  ]
+}

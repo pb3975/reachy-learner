@@ -1,0 +1,60 @@
+{
+  "source": "Wikimedia Commons ASL letters collection, WPClipart public-domain edition",
+  "author": "WPClipart (collection edited by Paul Sherman; Commons files maintained by Wikimedia contributors)",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/Category:ASL_letters",
+  "retrieval_date": "2026-08-31",
+  "modifications": "Wikimedia's 500-pixel PNG renders of the original SVG files are bundled without visual edits and renamed to letter-a.png through letter-z.png.",
+  "license_evidence_url": "https://commons.wikimedia.org/wiki/File:Sign_language_A.svg#File_information",
+  "license_evidence": "The Commons file records identify WPClipart as author and state that the work was released into the public domain worldwide, with unrestricted use where dedication is not legally possible. The same author and public-domain metadata were checked for all 26 source files through the Commons API before retrieval.",
+  "correctness_review": [
+    {
+      "name": "NIDCD: What Is American Sign Language?",
+      "url": "https://www.nidcd.nih.gov/health/american-sign-language",
+      "review": "Confirmed that fingerspelling is part of ASL and that fingerspelled letters correspond to distinct handshapes."
+    },
+    {
+      "name": "Laurent Clerc National Deaf Education Center: K-12 ASL Content Standards",
+      "url": "https://clerccenter.gallaudet.edu/resources/asl-content-standards/",
+      "review": "Used as the Deaf-education standards context for presenting ASL as a visual language and keeping the activity instructional rather than automatically graded."
+    },
+    {
+      "name": "Lifeprint / ASL University: Fingerspelling",
+      "url": "https://www.lifeprint.com/asl101/pages-layout/fingerspelling.htm",
+      "review": "Cross-checked the A-Z mapping and the explicit rule that J and Z trace their shapes in the air. Lifeprint is led by Deaf ASL educator Dr. Bill Vicars."
+    }
+  ],
+  "presentation": {
+    "perspective": "Viewer sees every source illustration exactly as published; the application does not mirror or rotate individual cards.",
+    "handedness": "A learner may use either dominant hand. A left-handed learner mirrors the shown handshape; the J and Z movement paths mirror with the hand.",
+    "movement": "The source J and Z assets include bold directional arrows. The manifest and UI also label both as moving letters and provide a spoken movement cue."
+  },
+  "assets": [
+    {"letter": "A", "file": "letter-a.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_A.svg"},
+    {"letter": "B", "file": "letter-b.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_B.svg"},
+    {"letter": "C", "file": "letter-c.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_C.svg"},
+    {"letter": "D", "file": "letter-d.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_D.svg"},
+    {"letter": "E", "file": "letter-e.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_E.svg"},
+    {"letter": "F", "file": "letter-f.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_F.svg"},
+    {"letter": "G", "file": "letter-g.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_G.svg"},
+    {"letter": "H", "file": "letter-h.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_H.svg"},
+    {"letter": "I", "file": "letter-i.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_I.svg"},
+    {"letter": "J", "file": "letter-j.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_J.svg"},
+    {"letter": "K", "file": "letter-k.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_K.svg"},
+    {"letter": "L", "file": "letter-l.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_L.svg"},
+    {"letter": "M", "file": "letter-m.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_M.svg"},
+    {"letter": "N", "file": "letter-n.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_N.svg"},
+    {"letter": "O", "file": "letter-o.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_O.svg"},
+    {"letter": "P", "file": "letter-p.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_P.svg"},
+    {"letter": "Q", "file": "letter-q.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_Q.svg"},
+    {"letter": "R", "file": "letter-r.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_R.svg"},
+    {"letter": "S", "file": "letter-s.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_S.svg"},
+    {"letter": "T", "file": "letter-t.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_T.svg"},
+    {"letter": "U", "file": "letter-u.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_U.svg"},
+    {"letter": "V", "file": "letter-v.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_V.svg"},
+    {"letter": "W", "file": "letter-w.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_W.svg"},
+    {"letter": "X", "file": "letter-x.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_X.svg"},
+    {"letter": "Y", "file": "letter-y.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_Y.svg"},
+    {"letter": "Z", "file": "letter-z.png", "source_url": "https://commons.wikimedia.org/wiki/File:Sign_language_Z.svg"}
+  ]
+}

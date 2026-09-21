@@ -1,0 +1,32 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - name: Install Python and dependencies
+        run: uv sync --group dev --frozen
+      - name: Unit and integration tests (browser tests skip without Chromium)
+        run: uv run pytest -q
+      - name: Byte-compile sources, scripts, and tests
+        run: uv run python -m compileall -q src scripts tests
+      - name: Syntax-check browser scripts
+        run: |
+          for file in src/reachy_learning/web/static/*.js; do node --check "$file"; done
+      - name: Lint deployment shell scripts
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q shellcheck
+          shellcheck deploy/pi/*.sh

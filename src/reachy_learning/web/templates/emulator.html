@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ESP32-S3 480×480 Emulator · Reachy Learning Buddy</title>
+    <link rel="stylesheet" href="/static/emulator.css" />
+  </head>
+  <body>
+    <header class="emulator-header">
+      <div><strong>ESP32-S3-Touch-LCD-4</strong><span>SKU 28154 · logical 480×480</span></div>
+      <nav><a href="/child">Child view</a><a href="/console">Parent diagnostics</a></nav>
+    </header>
+    <main>
+      <section id="device-stage" aria-label="Scaled 480 by 480 device emulator">
+        <div id="device-screen">
+          <header class="device-status"><span id="connection-state">connecting</span><span id="lifecycle-status">Waiting to start</span><span id="frame-revision">r0</span></header>
+          <div id="progress" hidden><span id="progress-label"></span><span id="progress-count"></span></div>
+          <section id="device-content" aria-live="polite">
+            <p id="device-kind" class="device-kind">Choose a lesson</p>
+            <div id="device-visual">●‿●</div>
+            <h1 id="device-text">Connecting to the local display transport…</h1>
+            <p id="device-error" hidden></p>
+          </section>
+          <div id="device-actions" aria-label="Touch actions"></div>
+          <div id="lifecycle-card" class="lifecycle-card" hidden><strong id="lifecycle-title">Paused</strong><span id="lifecycle-detail">Reachy will continue soon.</span></div>
+          <div id="connection-overlay"><strong id="overlay-title">Connecting</strong><span id="overlay-detail">Looking for the lesson.</span></div>
+        </div>
+      </section>
+
+      <aside class="fault-panel" aria-labelledby="fault-heading">
+        <div class="panel-heading"><div><p>Developer-only</p><h2 id="fault-heading">Transport and fault controls</h2></div><label>Mode <select id="mode"><option value="touch">Touch enabled</option><option value="display_only">Display only</option></select></label></div>
+        <div class="fault-grid">
+          <button id="disconnect" type="button">Disconnect</button>
+          <button id="reconnect" type="button">Reconnect / resync</button>
+          <label><input id="drop-ack" type="checkbox" /> Drop frame acknowledgements</label>
+          <label><input id="delay-ack" type="checkbox" /> Delay acknowledgement</label>
+          <label><input id="timeout-transport" type="checkbox" /> Stop heartbeat (timeout)</label>
+          <button id="stale-action" type="button">Send stale revision</button>
+          <button id="duplicate-action" type="button">Repeat last action ID</button>
+        </div>
+        <dl class="diagnostics">
+          <div><dt>Client ID</dt><dd id="client-id"></dd></div>
+          <div><dt>Last frame</dt><dd id="last-frame">—</dd></div>
+          <div><dt>Last acknowledged</dt><dd id="last-ack">—</dd></div>
+          <div><dt>Connection detail</dt><dd id="connection-detail">—</dd></div>
+          <div><dt>Reconnect attempts</dt><dd id="reconnect-count">0</dd></div>
+          <div><dt>Last result/error</dt><dd id="transport-result">—</dd></div>
+        </dl>
+        <p class="privacy">Diagnostics are in memory only. They are not learner history and are excluded from exports.</p>
+      </aside>
+    </main>
+    <script src="/static/emulator.js" defer></script>
+  </body>
+</html>

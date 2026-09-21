@@ -1,0 +1,9 @@
+menu "Reachy Learning Display"
+
+config RLB_FORCE_DISPLAY_ONLY
+    bool "Force display-only mode at build time"
+    default n
+    help
+        Ignore provisioned touch mode and render without lesson action controls.
+
+endmenu

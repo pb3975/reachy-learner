@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reachy Learning Buddy</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body class="child-page">
+    <header class="topbar">
+      <a class="brand" href="/child" aria-label="Reachy Learning Buddy home">
+        <span class="robot-face">●‿●</span>
+        <span>Reachy Learning Buddy</span>
+      </a>
+      <a class="quiet-link" href="/console">Parent console</a>
+    </header>
+
+    <main class="child-shell">
+      <section class="lesson-card" aria-live="polite">
+        <div id="idle-content">
+          <p class="eyebrow">Pick an adventure</p>
+          <h1>Ready to learn together?</h1>
+          <p id="active-learner" class="active-learner" aria-live="polite">Loading learner…</p>
+          <p class="supporting">Choose one favorite, or try them all in an adventure.</p>
+          <div class="lesson-choices">
+            <button class="lesson-choice mixed-choice" data-start-lesson="mixed">
+              <span aria-hidden="true">🚀</span>
+              <strong>Mixed adventure</strong>
+              <small>Numbers, sounds, maps, hand letters, and review</small>
+            </button>
+            <button class="lesson-choice" data-start-lesson="math">
+              <span aria-hidden="true">🔢</span>
+              <strong>Number games</strong>
+              <small>Numbers and counting</small>
+            </button>
+            <button class="lesson-choice" data-start-lesson="phonics">
+              <span aria-hidden="true">🔤</span>
+              <strong>Letter sounds</strong>
+              <small>Letters, sounds, and spelling</small>
+            </button>
+            <button class="lesson-choice" data-start-lesson="geography">
+              <span aria-hidden="true">🗺️</span>
+              <strong>Map games</strong>
+              <small>Places, flags, and maps</small>
+            </button>
+            <button class="lesson-choice" data-start-lesson="asl">
+              <span aria-hidden="true">🤟</span>
+              <strong>Hand letters</strong>
+              <small>Practice the ASL alphabet</small>
+            </button>
+          </div>
+        </div>
+
+        <div id="lesson-content" hidden>
+          <div class="lesson-meta">
+            <div class="lesson-progress-labels">
+              <span id="skill" class="pill">Math</span>
+              <span id="segment-progress" class="segment-progress" hidden></span>
+            </div>
+            <span id="robot-behavior" class="robot-status">Reachy is listening</span>
+          </div>
+          <div id="pause-content" class="pause-content" hidden>
+            <div id="pause-icon" class="pause-icon" aria-hidden="true">🌈</div>
+            <h1 id="pause-message">Get ready for the next part!</h1>
+            <button id="continue" class="primary giant" type="button" disabled>Ready</button>
+            <p id="continue-status" class="microphone-status">Listen first, then tap Ready.</p>
+          </div>
+          <div id="activity-content">
+            <div id="visual" class="visual"></div>
+            <div id="asl-reference" class="asl-reference" hidden>
+              <div class="asl-letter-row">
+                <strong id="asl-letter" class="asl-letter"></strong>
+                <span id="asl-movement-badge" class="movement-badge" hidden>Moving letter</span>
+              </div>
+              <img id="asl-image" class="asl-image" alt="" />
+              <p id="asl-movement-cue" class="movement-cue" hidden></p>
+            </div>
+            <h1 id="prompt">Loading your question…</h1>
+            <p id="feedback" class="feedback" hidden></p>
+            <div id="scored-answer-controls">
+              <div class="microphone-panel">
+                <button id="microphone" class="microphone" type="button" disabled>
+                  🎙️ Start talking
+                </button>
+                <button id="stream-talk" class="microphone" type="button" hidden disabled>
+                  🎧 Talk from this device
+                </button>
+                <p id="microphone-status" class="microphone-status">Checking the local microphone…</p>
+              </div>
+              <form id="answer-form" class="answer-form">
+                <label for="answer">What Reachy heard — or type the answer</label>
+                <div class="answer-row">
+                  <input id="answer" name="answer" inputmode="text" autocomplete="off" required />
+                  <button id="answer-submit" class="primary" type="submit">Answer</button>
+                </div>
+              </form>
+            </div>
+            <div id="asl-confirmation" class="asl-confirmation" hidden>
+              <button id="asl-confirm" class="primary giant" type="button" disabled>I made the sign</button>
+              <p id="asl-confirm-status" class="microphone-status">Listen first, then try it.</p>
+            </div>
+            <div class="lesson-actions">
+              <button id="hint" class="secondary" type="button">Give me a hint</button>
+              <button id="skip" class="secondary" type="button">Skip this one</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="summary-content" hidden>
+          <p class="eyebrow">High five!</p>
+          <h1 id="summary">Nice learning today.</h1>
+          <button id="restart" class="primary giant">Play again</button>
+        </div>
+
+        <div id="voice-controls" class="voice-controls" hidden>
+          <div class="lesson-actions">
+            <button id="repeat" class="secondary" type="button" aria-label="Hear this voice message again">🔊 Hear it again</button>
+            <button id="pause-voice" class="secondary" type="button" aria-label="Pause Reachy's voice" hidden>⏸ Pause voice</button>
+            <button id="resume-voice" class="secondary" type="button" aria-label="Resume Reachy's voice" hidden>▶ Resume voice</button>
+            <button id="stop-voice" class="secondary" type="button" aria-label="Stop Reachy's voice" hidden>■ Stop voice</button>
+          </div>
+          <p id="voice-status" class="voice-status" role="status">Voice is ready.</p>
+        </div>
+      </section>
+    </main>
+    <script src="/static/child.js" defer></script>
+  </body>
+</html>

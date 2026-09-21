@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Parent Portal · Reachy Learning Buddy</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body class="console-page">
+    <header class="topbar">
+      <a class="brand" href="/console"><span class="robot-face">●‿●</span><span>Parent Portal</span></a>
+      <a class="quiet-link" href="/child">Open child view</a>
+      <a class="quiet-link" href="/emulator/esp32">Open ESP32 emulator</a>
+    </header>
+
+    <main class="parent-shell">
+      <section class="profile-panel panel" aria-labelledby="profile-heading">
+        <div class="panel-heading">
+          <div><p class="eyebrow">Local learner profiles</p><h1 id="profile-heading">Choose a learner</h1></div>
+          <span id="connection" class="status-dot" role="status">Connected</span>
+        </div>
+        <label for="profile-select">Viewing progress for</label>
+        <select id="profile-select"></select>
+        <p id="profile-status" class="form-status" role="status"></p>
+        <div class="profile-actions">
+          <form id="create-profile-form">
+            <label for="new-nickname">Add a learner nickname</label>
+            <div class="inline-form"><input id="new-nickname" maxlength="40" required /><button class="primary" type="submit">Create</button></div>
+          </form>
+          <form id="rename-profile-form">
+            <label for="rename-nickname">Rename selected learner</label>
+            <div class="inline-form"><input id="rename-nickname" maxlength="40" required /><button type="submit">Rename</button></div>
+          </form>
+        </div>
+        <div class="profile-management-row">
+          <button id="activate-profile" type="button">Use in child view</button>
+          <label for="archive-replacement">Replacement if archiving the active learner</label>
+          <select id="archive-replacement"><option value="">Choose replacement</option></select>
+          <button id="archive-profile" class="danger" type="button">Archive profile</button>
+        </div>
+        <p class="privacy-note">Nicknames and learning records stay in this laptop's local SQLite database. No child data is sent to a cloud service.</p>
+      </section>
+
+      <section class="overview-panel panel" aria-labelledby="overview-heading">
+        <p class="eyebrow">Overview</p>
+        <h2 id="overview-heading">Progress for <span id="selected-nickname">—</span></h2>
+        <div id="mastery-chart" class="mastery-chart" aria-label="Current math and phonics mastery"></div>
+        <div class="table-scroll">
+          <table id="mastery-table">
+            <caption>Current mastery data table</caption>
+            <thead><tr><th>Domain</th><th>Skill</th><th>Mastery</th><th>Correct</th><th>Attempts</th><th>Last practiced</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="history-panel panel" aria-labelledby="history-heading">
+        <div class="panel-heading">
+          <div><p class="eyebrow">Learning history</p><h2 id="history-heading">Sessions</h2></div>
+          <div class="filter-row">
+            <label for="lesson-filter">Lesson <select id="lesson-filter"><option value="all">All</option><option value="math">Math</option><option value="phonics">Phonics</option><option value="geography">Geography</option><option value="asl">ASL</option><option value="mixed">Mixed</option></select></label>
+            <label for="range-filter">Range <select id="range-filter"><option value="recent">Recent 25</option><option value="all">All (up to 500)</option></select></label>
+          </div>
+        </div>
+        <div class="table-scroll">
+          <table id="sessions-table">
+            <caption>Session history; activate a row's Details button for full activity</caption>
+            <thead><tr><th>Started</th><th>Lesson</th><th>Status</th><th>Math scored</th><th>Phonics scored</th><th>Geography scored</th><th>ASL manual practice</th><th></th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <article id="session-detail" class="session-detail" aria-live="polite"><p class="muted">Choose session details to inspect one session.</p></article>
+      </section>
+
+      <section class="activity-panel panel" aria-labelledby="attempt-heading">
+        <p class="eyebrow">Scored activity</p>
+        <h2 id="attempt-heading">Math, phonics, and geography attempts</h2>
+        <p class="muted">ASL is not included in scores or accuracy.</p>
+        <div class="table-scroll"><table id="attempts-table"><caption>Chronological scored attempt history</caption><thead><tr><th>Time</th><th>Domain</th><th>Skill</th><th>Result</th><th>Submitted</th><th>Expected</th><th>Heard</th><th>Confirmed</th><th>Interpreter</th></tr></thead><tbody></tbody></table></div>
+      </section>
+
+      <section class="asl-history-panel panel" aria-labelledby="asl-history-heading">
+        <p class="eyebrow">Self-reported practice · not scored</p>
+        <h2 id="asl-history-heading">ASL practice</h2>
+        <div class="table-scroll"><table id="asl-table"><caption>Chronological self-reported ASL practice history</caption><thead><tr><th>Time</th><th>Letter</th><th>Outcome</th><th>Confirmation</th></tr></thead><tbody></tbody></table></div>
+      </section>
+
+      <section class="voice-panel panel" aria-labelledby="voice-heading">
+        <p class="eyebrow">Reachy's voice</p>
+        <h2 id="voice-heading">Voice preview</h2>
+        <p id="voice-active" class="muted">Loading voice information…</p>
+        <ul id="voice-list" class="voice-list"></ul>
+        <form id="piper-preview-form" class="inline-form" hidden>
+          <label for="piper-speaker">Piper speaker <input id="piper-speaker" type="number" min="0" max="903" value="0" /></label>
+          <button type="submit">Preview speaker</button>
+        </form>
+        <audio id="voice-player" controls hidden></audio>
+        <p class="muted">Previews play the same six lesson sentences. The active voice is chosen by the Pi's environment file.</p>
+      </section>
+
+      <section class="moves-panel panel" aria-labelledby="moves-heading">
+        <p class="eyebrow">Reachy presence</p>
+        <h2 id="moves-heading">Moves</h2>
+        <p id="moves-status" class="muted">Loading move information…</p>
+        <ul id="moves-list" class="voice-list"></ul>
+        <p id="moves-recent" class="muted"></p>
+        <span id="moves-play-status" class="form-status" role="status"></span>
+      </section>
+
+      <section class="curriculum-panel panel" aria-labelledby="curriculum-heading">
+        <p class="eyebrow">Learner defaults</p>
+        <h2 id="curriculum-heading">Curriculum settings</h2>
+        <form id="curriculum-form">
+          <fieldset><legend>Enabled lesson choices</legend><div class="check-grid"><label><input type="checkbox" name="enabled" value="math" /> Math</label><label><input type="checkbox" name="enabled" value="phonics" /> Phonics</label><label><input type="checkbox" name="enabled" value="geography" /> Geography map games</label><label><input type="checkbox" name="enabled" value="asl" /> ASL hand letters</label><label><input type="checkbox" name="enabled" value="mixed" /> Mixed adventure</label></div></fieldset>
+          <label for="default-lesson">Default child lesson</label><select id="default-lesson"><option value="math">Math</option><option value="phonics">Phonics</option><option value="geography">Geography map games</option><option value="asl">ASL hand letters</option><option value="mixed">Mixed adventure</option></select>
+          <fieldset><legend>Default mixed-adventure lengths</legend><div class="number-grid"><label>Math <input id="math-items" type="number" min="1" max="10" required /></label><label>Phonics <input id="phonics-items" type="number" min="1" max="10" required /></label><label>Geography <input id="geography-items" type="number" min="0" max="10" required /></label><label>ASL <input id="asl-items" type="number" min="1" max="10" required /></label><label>Review <input id="review-items" type="number" min="0" max="10" required /></label></div></fieldset>
+          <fieldset><legend>Schedule a wiggle break after</legend><div class="check-grid"><label><input type="checkbox" name="break" value="math" /> Math</label><label><input type="checkbox" name="break" value="phonics" /> Phonics</label><label><input type="checkbox" name="break" value="geography" /> Geography</label><label><input type="checkbox" name="break" value="asl" /> ASL</label></div></fieldset>
+          <fieldset><legend>Geography</legend><div class="check-grid"><label><input type="checkbox" id="geography-naming" /> Ask for spoken capital names (free answers, off by default)</label></div><p class="muted">Recognition and choice questions (landmarks, flags, water or land, capital choices, continents) are always part of map games; zero geography items keeps the mixed adventure as it was.</p></fieldset>
+          <button class="primary" type="submit">Save curriculum</button><span id="curriculum-status" class="form-status" role="status"></span>
+        </form>
+      </section>
+
+      <section class="export-panel panel" aria-labelledby="export-heading">
+        <p class="eyebrow">Portable local copy</p><h2 id="export-heading">Export learner data</h2>
+        <p>Download one learner's profile, curriculum, sessions, scored attempts, manual ASL practice, and current mastery as a documented ZIP.</p>
+        <button id="export-data" class="primary" type="button">Export learner data</button><span id="export-status" class="form-status" role="status"></span>
+      </section>
+
+      <details class="diagnostics-panel panel">
+        <summary><strong>Developer diagnostics and live controls</strong></summary>
+        <p class="muted">These controls expose implementation details for local testing and are not normal parent tasks.</p>
+        <p><strong>Device transport</strong><br /><span id="device-transport">No emulator connection.</span></p>
+        <p><strong>Reachy audio board</strong><br /><span id="audio-board">Not reported yet.</span></p>
+        <p><strong>Reachy presence</strong><br /><span id="presence">Not reported yet.</span></p>
+        <div class="button-grid">
+          <button id="reset-audio" class="danger" type="button" disabled>Reset Reachy audio</button>
+          <span id="audio-reset-status" class="form-status" role="status"></span>
+        </div>
+        <div class="button-grid">
+          <button id="fake-speaker-start" type="button">Fake speaker: start</button>
+          <button id="fake-speaker-complete" type="button">Fake speaker: complete</button>
+          <button id="fake-microphone-start" type="button">Fake microphone: listen</button>
+          <button id="fake-microphone-inject" type="button">Inject “four” fixture</button>
+          <button id="simulated-asl-letter" type="button">Simulate ASL candidate A</button>
+        </div>
+        <div class="button-grid">
+          <button data-command="start" data-lesson="mixed" class="primary">Start mixed</button><button data-command="start" data-lesson="math" class="primary">Start math</button><button data-command="start" data-lesson="phonics" class="primary">Start phonics</button><button data-command="start" data-lesson="geography" class="primary">Start geography</button><button data-command="start" data-lesson="asl" class="primary">Start ASL</button>
+          <button data-command="stop" class="danger">Stop</button><button data-command="continue" id="console-continue">Ready / continue</button><button data-command="confirm" class="asl-console-control">Practice completed</button><button data-command="correct" class="scored-console-control">Correct</button><button data-command="incorrect" class="scored-console-control">Incorrect</button><button data-command="hint">Hint</button><button data-command="skip">Skip</button><button data-command="repeat">Repeat</button><button data-presentation-command="pause">Pause voice</button><button data-presentation-command="resume">Resume voice</button><button data-presentation-command="stop">Stop voice</button>
+        </div>
+        <form id="speech-form" class="speech-simulator scored-console-control"><label for="speech-input">Simulated child speech</label><div class="answer-row"><input id="speech-input" required /><button class="primary" type="submit">Submit</button></div></form>
+        <dl class="state-grid">
+          <div><dt>State</dt><dd id="state">IDLE</dd></div><div><dt>Lesson</dt><dd id="lesson-type">—</dd></div><div><dt>Active domain</dt><dd id="active-domain">—</dd></div><div><dt>Mixed segment</dt><dd id="current-segment">—</dd></div><div><dt>Robot behavior</dt><dd id="behavior">idle</dd></div><div><dt>Result</dt><dd id="result">—</dd></div><div><dt>Presentation revision</dt><dd id="presentation-revision">—</dd></div><div><dt>Presentation lifecycle</dt><dd id="presentation-lifecycle">—</dd></div><div><dt>Pending voice events</dt><dd id="presentation-queue">0</dd></div>
+          <div class="wide"><dt>Spoken output</dt><dd id="spoken-output">—</dd></div><div class="wide"><dt>Configured voice profile</dt><dd id="voice-profile">—</dd></div><div class="wide"><dt>Resolved browser voice</dt><dd id="resolved-voice">Not reported yet</dd></div><div class="wide"><dt>Last voice interruption / error</dt><dd id="presentation-diagnostic">—</dd></div><div class="wide"><dt>Resolved mixed plan</dt><dd id="mixed-plan">—</dd></div><div class="wide"><dt>Segment progress</dt><dd id="segment-progress-console">—</dd></div><div class="wide"><dt>Review queue</dt><dd id="review-queue">—</dd></div>
+        </dl>
+        <div class="question-inspector"><p><strong>Current question</strong><br /><span id="question">—</span></p><p><strong>Current ASL card</strong><br /><span id="asl-card">—</span></p><p><strong>Expected answer</strong><br /><span id="expected">—</span></p><p><strong>Submitted answer</strong><br /><span id="submitted">—</span></p></div>
+        <div id="mixed-summaries" hidden></div><div id="practice-completions" hidden></div><div id="progress" hidden></div>
+        <h3>Event log</h3><ol id="events" class="event-log"><li class="muted">Start a session to see events.</li></ol>
+      </details>
+    </main>
+    <script src="/static/console.js" defer></script>
+  </body>
+</html>

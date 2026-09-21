@@ -1,0 +1,368 @@
+{
+  "source": "Wikimedia Commons",
+  "source_url": "https://commons.wikimedia.org/",
+  "license_policy": "Only files whose Commons metadata reports CC0 or public domain are accepted; the licence is re-checked by scripts/fetch_geography_photos.py on every fetch.",
+  "thumbnail_width": 640,
+  "assets": [
+    {
+      "picture": "landmark-united-states",
+      "country": "United States",
+      "landmark": "the Statue of Liberty",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+      "title": "File:Statue of Liberty 7.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty_7.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Statue_of_Liberty_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "39873352db7f9f4ed7499b6a8f9994ff2540352a",
+      "original_size": [
+        1464,
+        2022
+      ],
+      "license_short": "Public domain",
+      "license": "pd",
+      "license_url": "",
+      "artist": "Elcobbola",
+      "credit": "Own work",
+      "description": "Statue of Liberty",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-united-states.jpg",
+      "modifications": "Commons-rendered 640x884 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "a58c21627c24c15721d32f4331bd346d861224f15a2bc04a12f05013443ee05a",
+      "thumb_size": [
+        640,
+        884
+      ],
+      "bytes": 22520,
+      "sha256": "a72df2bcd189e44b5d51a48f6ab570d1cd6abf34af80ee7640b965e1b3b69ec4"
+    },
+    {
+      "picture": "landmark-canada",
+      "country": "Canada",
+      "landmark": "the CN Tower",
+      "landmark_reference": "https://en.wikipedia.org/wiki/CN_Tower",
+      "title": "File:CN Tower, Toronto, Canada (Unsplash).jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:CN_Tower,_Toronto,_Canada_(Unsplash).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/CN_Tower%2C_Toronto%2C_Canada_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "1597e65fd27c555a439f158e1696091dd06b87e7",
+      "original_size": [
+        2959,
+        1978
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Tim Gouw punttim",
+      "credit": "https://unsplash.com/photos/uhezNiYWSVU\nImage at the Wayback Machine\n\nGallery at the Wayback Machine",
+      "description": "CN Tower, Toronto, Canada",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-canada.jpg",
+      "modifications": "Commons-rendered 640x428 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "0f3eaefb5533e77822d59959706b44c5694a591a6a4985a799fa37ed34113ebe",
+      "thumb_size": [
+        640,
+        428
+      ],
+      "bytes": 9211,
+      "sha256": "657dbae5988d2f31a05ed0da194d58136b4ec26e4be925dafc586164a14548cd"
+    },
+    {
+      "picture": "landmark-mexico",
+      "country": "Mexico",
+      "landmark": "the pyramid at Chichen Itza",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Chichen_Itza",
+      "title": "File:Kukulcán pyramid.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Kukulc%C3%A1n_pyramid.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Kukulc%C3%A1n_pyramid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "2c4e9da414f4fd8e31e99b1110a94263561c9c4a",
+      "original_size": [
+        3840,
+        2160
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Kos Nina",
+      "credit": "Own work",
+      "description": "Kukulcán pyramid",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-mexico.jpg",
+      "modifications": "Commons-rendered 640x360 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "120bbc47d311e41a0fcc9f27f761f7128083af6f5efd6e65bf3977cc28f64b6e",
+      "thumb_size": [
+        640,
+        360
+      ],
+      "bytes": 33545,
+      "sha256": "08a465d3c82d577e42c1d383593d343316889d2a607e0e024684579ba538a23a"
+    },
+    {
+      "picture": "landmark-brazil",
+      "country": "Brazil",
+      "landmark": "the Christ the Redeemer statue",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)",
+      "title": "File:Christ the Redeemer on Corcovado Mountain, Rio de Janeiro, Brazil.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Christ_the_Redeemer_on_Corcovado_Mountain,_Rio_de_Janeiro,_Brazil.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Christ_the_Redeemer_on_Corcovado_Mountain%2C_Rio_de_Janeiro%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "33c5ad953e8301001bc32719dd45c102ae052cce",
+      "original_size": [
+        5665,
+        4311
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Wilfredor",
+      "credit": "Own work",
+      "description": "Christ the Redeemer on Corcovado Mountain in Rio de Janeiro, Brazil",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-brazil.jpg",
+      "modifications": "Commons-rendered 640x487 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "85c69b1e4f8767de5eb392211a46b470fe84cddfea8e5d4e037249ad7939b606",
+      "thumb_size": [
+        640,
+        487
+      ],
+      "bytes": 15118,
+      "sha256": "9638b69ffb349547ef18f838935eb5e54dc5c150f65fe7c65c69c4b8a13277cb"
+    },
+    {
+      "picture": "landmark-united-kingdom",
+      "country": "United Kingdom",
+      "landmark": "Big Ben",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Big_Ben",
+      "title": "File:Big Ben in the sun.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Big_Ben_in_the_sun.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Big_Ben_in_the_sun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "86033b78e59750bba28afe8c4c170bd94074b94f",
+      "original_size": [
+        1514,
+        2559
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "John Dillenbeck",
+      "credit": "https://www.flickr.com/photos/201239497@N05/53928972169/",
+      "description": "Big Ben in March of 2024",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-united-kingdom.jpg",
+      "modifications": "Commons-rendered 640x1082 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "de5123ebf64c27856af5fc2ac06be53115d4ac2bc612a3e9130a28fc9b5f30dc",
+      "thumb_size": [
+        640,
+        1082
+      ],
+      "bytes": 28363,
+      "sha256": "3864d3715c7602212c6197ace90392ed300addfe04d205ed728ac54602235bb8"
+    },
+    {
+      "picture": "landmark-france",
+      "country": "France",
+      "landmark": "the Eiffel Tower",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "title": "File:Tour Eiffel vue du Champ-de-Mars.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Tour_Eiffel_vue_du_Champ-de-Mars.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Tour_Eiffel_vue_du_Champ-de-Mars.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "dd0e937299099bdcd272cda8b72270e55c7aa449",
+      "original_size": [
+        2010,
+        3020
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Jebulon",
+      "credit": "Own work",
+      "description": "Eiffel Tower, from Champ-de-Mars, Paris.",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-france.jpg",
+      "modifications": "Commons-rendered 640x962 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "406dc227e595716a2df1f2c60b06fb85e602ccf8db3e3a65898832c1ff4471bd",
+      "thumb_size": [
+        640,
+        962
+      ],
+      "bytes": 20621,
+      "sha256": "f0d250fb1789359e70a67ad37425fd10a9cdda958afdd6264cc06bbefe5caf08"
+    },
+    {
+      "picture": "landmark-italy",
+      "country": "Italy",
+      "landmark": "the Leaning Tower of Pisa",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa",
+      "title": "File:Leaning Tower of Pisa, 2023.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Leaning_Tower_of_Pisa,_2023.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Leaning_Tower_of_Pisa%2C_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "185d5c718e3542fbae9009bc8e2eaf1ef71bed62",
+      "original_size": [
+        3840,
+        5120
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Julian Lupyan",
+      "credit": "Own work",
+      "description": "Leaning Tower of Pisa, 2023",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-italy.jpg",
+      "modifications": "Commons-rendered 640x853 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "665fa21e0244f54a48269956213ed05df03e78bbb90ca59cb5f6354784dd63bd",
+      "thumb_size": [
+        640,
+        853
+      ],
+      "bytes": 39155,
+      "sha256": "11e74bdc2d4ba576189df733c93f8dc32e06157a3abc13d37386e09d85e28670"
+    },
+    {
+      "picture": "landmark-egypt",
+      "country": "Egypt",
+      "landmark": "the Pyramids of Giza",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Giza_pyramid_complex",
+      "title": "File:Pyramids in Giza - Egypt.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pyramids_in_Giza_-_Egypt.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Pyramids_in_Giza_-_Egypt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "96df099343401458dc54bde943551e5b11b66cfb",
+      "original_size": [
+        2499,
+        1195
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Walkerssk",
+      "credit": "https://www.goodfreephotos.com/Free-Stock-Photos/full-view-of-the-pyramids-in-giza-egypt.jpg.php",
+      "description": "Vista panorámica de las pirámides de Guiza",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-egypt.jpg",
+      "modifications": "Commons-rendered 640x306 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "a4c1c70c24c7d0f029f626840c7d1fbeb4dc8a09181fda00aaafdb5c64a68bd5",
+      "thumb_size": [
+        640,
+        306
+      ],
+      "bytes": 17762,
+      "sha256": "830098d546d6a3aef35c0ae1ca6de1ca3a87336fb6de0d8b9bb03c037d7dacf6"
+    },
+    {
+      "picture": "landmark-india",
+      "country": "India",
+      "landmark": "the Taj Mahal",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Taj_Mahal",
+      "title": "File:Taj Mahal 2018.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Taj_Mahal_2018.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Taj_Mahal_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "3984f0d12476ae306614bb8f285de17e630539f4",
+      "original_size": [
+        4943,
+        3648
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Almbauer",
+      "credit": "Own work",
+      "description": "Taj Mahal",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-india.jpg",
+      "modifications": "Commons-rendered 640x472 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "cf44092b8d1466f15a7cfa47b14388e51071cb81f4edc11e6171bb2e60259d05",
+      "thumb_size": [
+        640,
+        472
+      ],
+      "bytes": 26873,
+      "sha256": "30acf68d4915869a90afa2fbd51f0a23fa8c781abe30f502bac0f03604c1faa6"
+    },
+    {
+      "picture": "landmark-china",
+      "country": "China",
+      "landmark": "the Great Wall of China",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+      "title": "File:Great Wall of China July 2006.JPG",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Great_Wall_of_China_July_2006.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "c0c8b8b84cb0a0d5e88f4985eac657adfc29d610",
+      "original_size": [
+        2288,
+        1712
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Velatrix",
+      "credit": "Own work",
+      "description": "The Great Wall of China at Mutianyu, near Beijing, in July 2006.",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-china.jpg",
+      "modifications": "Commons-rendered 640x479 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "bf8b419eac6cd68ce23f2fadff92b029291ba8b5c09c6ee063337ee84665d808",
+      "thumb_size": [
+        640,
+        479
+      ],
+      "bytes": 50164,
+      "sha256": "fefee1ed8a202ce142e111d0e695ed189dfa56c7c8c68b97ed1f317260568b65"
+    },
+    {
+      "picture": "landmark-japan",
+      "country": "Japan",
+      "landmark": "Mount Fuji",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Mount_Fuji",
+      "title": "File:Mount Fuji at sunset, March 2025.jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_at_sunset,_March_2025.jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Mount_Fuji_at_sunset%2C_March_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "c1730241e4ee76fdc04c6f3f620af2b0ae479ec8",
+      "original_size": [
+        11650,
+        7767
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Romain Guy from San Francisco, USA",
+      "credit": "富士山",
+      "description": "Mount Fuji",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-japan.jpg",
+      "modifications": "Commons-rendered 640x427 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "2d3640e62360878b79dc62f11db6a226b7ba73e81b6e5868311e80573ac78cb0",
+      "thumb_size": [
+        640,
+        427
+      ],
+      "bytes": 15285,
+      "sha256": "89408896661b5fecc52beda7eae6cc7ae996a39ffef9e578803633190d527cce"
+    },
+    {
+      "picture": "landmark-australia",
+      "country": "Australia",
+      "landmark": "the Sydney Opera House",
+      "landmark_reference": "https://en.wikipedia.org/wiki/Sydney_Opera_House",
+      "title": "File:The Sydney Opera House (9342488636).jpg",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Sydney_Opera_House_(9342488636).jpg",
+      "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/The_Sydney_Opera_House_%289342488636%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "original_sha1": "4d80efaac5934e22fbf5ee477d9a172a0a802ae6",
+      "original_size": [
+        1576,
+        1103
+      ],
+      "license_short": "CC0",
+      "license": "cc0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "credit": "The Sydney Opera House",
+      "description": "Shaded by The Harbour  Bridge",
+      "retrieval_date": "2026-09-05",
+      "file": "landmark-australia.jpg",
+      "modifications": "Commons-rendered 640x448 JPEG thumbnail of the original, auto-oriented, resized to fit 480x480 and re-encoded at JPEG quality 82 with metadata stripped by ImageMagick 7; the ESP32 asset is a centre-cropped palette image derived from it.",
+      "thumb_sha256": "eb0ffa5db4e128dd7f104e2b09a9863fce2386dd524b33940dfc0c7582b24a11",
+      "thumb_size": [
+        640,
+        448
+      ],
+      "bytes": 35103,
+      "sha256": "17bb5b5a80521a21f6ccd4492db6de0b09c552b97437ac66f7b5af94c7fb3f26"
+    }
+  ]
+}
