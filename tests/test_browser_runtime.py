@@ -1280,6 +1280,13 @@ def test_esp32_emulator_logical_viewport_display_only_actions_and_recovery(
     assert desktop["internalVerticalOverflow"] is False
 
 
+# The page adds the picture and its text together, but the picture loads later.
+GEOGRAPHY_PICTURE_LOADED = """
+const image = document.querySelector('#visual .geo-picture img');
+return Boolean(image && image.complete && image.naturalWidth > 0);
+"""
+
+
 def test_child_page_renders_geography_picture_choices_and_place_pictures(
     live_app: str, browser: _WebDriver
 ) -> None:
@@ -1296,6 +1303,7 @@ def test_child_page_renders_geography_picture_choices_and_place_pictures(
     browser.wait_until(
         "return document.querySelectorAll('#visual .geo-choices li').length >= 2"
     )
+    browser.wait_until(GEOGRAPHY_PICTURE_LOADED)
     rendered = browser.execute(
         """
         const image = document.querySelector('#visual .geo-picture img');
@@ -1348,6 +1356,7 @@ def test_child_page_renders_geography_picture_choices_and_place_pictures(
     browser.wait_until(
         "return (document.querySelector('#visual .geo-name')?.textContent || '').length > 0"
     )
+    browser.wait_until(GEOGRAPHY_PICTURE_LOADED)
     naming = browser.execute(
         """
         const image = document.querySelector('#visual .geo-picture img');
